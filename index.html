@@ -1,0 +1,2495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FBF7EF" />
+  <meta name="description" content="mochi — your cuddly creative co-pilot for copywriting, campaign planning, ideation, and product strategy." />
+
+  <title>mochi · creative co-pilot</title>
+
+  <!-- PWA -->
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAABmJLR0QA/wD/AP+gvaeTAAAgAElEQVR4nO19eZjcxJn3ryT19Jy2x2N7ZmwP42vGBh+AOUK4Y0K4Ngf5AkmWhCQEkpDN5iAkmy/ZZMnmXnJ9+MkSAw8hkN0Qm1wQsrAJJpgQc8bG2OD7Gh8zHs999iG93x8tdZdKJbW6p2d61KPf8+jpqrdK0iv17633rVKpxDCJQLReRddQi65jGQNrJWJLwaiVgdUQqAbAdABVAMqLrGoIOYYB9BFDLyP0geEkEe1gxF5VyXgVDQt3M/aWZLGV5MGKeXIiYvETD67UyFhDCtaAcDFSJA9RmhgF2F8Zo0eVpP4om3vzoWIrVBQDiB1/YLmiGDcysBsAzCuGDiGKDwa8CmIbFCj3soYbTxRJh4kBHVtXaWjRj4DoJgJWT9R5QwQCMQAPGwpbWzb7w69M5InH3QCo6xfTDD32SSL2OQBzxvt8IQIOwjMG8C9lDTe9MBGnGzcDoAM/Kzcq6HZiuA1A7XidJ0RJgsCwXiV8mdXftH88TzQuBpDouP8KENYyoGU8jh9iyiBGwA+1gcGvs5ZPx8bjBAU1AOpc16gb2l0gvKeQxw0xtcGA13SGD5bVf/TVcTh2YZDouPdyRspDAOoLdcwQITjEGfBvSn3NnYxdrxfqoGM2AKL1arJ94KuM4V8BqAXQKUQIL/yvGlXey2o/0luIg43JAKh73XQ9rv0GoDWFUCZECD8g4A1NwTvYnJv3jvVYeRsAnfhZg2HoTxBw+liVCBEiD3QT6LpIwy0bx3KQvAyA2u9dmAR7koHCUZ4QxUQcwPVawy2/z/cAORsAnbhviW7QswAa8j1piBAFRByg67SGjz2az85KLpWp/e45SZ0eR0j+EJMHZQB7JNlx77vz2dm3B6Cuu6YZ8ehfiLEz8zlRiBDjjATBuCrS8ImnctnJlwcgukPTE+W/DckfYhIjwpiygY6tW5bLTr48QOLYum8xxr6cn14hQkwoDqhMP4813OprenVWA0gcW/c2xvA/yLG/ECJE8UDPqg3taxi7I+vbZ54GQJ3rGpNJbEU4jTlE8PCNSOPHv5atkmernkxiLULyhwgmvpJovzfrDAVXD5A49tMrkQp9QoQIJAhoiyS1M1jTzd1udaQegPbcFQXD/xs/1UKEGH8woEnX9Du96kgNIFkd/SKA1nHRKkSICQSBPpLouOd8t3JHCERdd01LxiMHEb7GGKJ08JrW0LFaNirk8ADJROSTCMkforSwMtHRcKuswOYB6MDPypPlIwcQzvUJUXKgDo20RWzux4d5qc0DJMpHPoqQ/CFKEqw+geTHHVI+kzh29ysAhYtWhShVtGv66CLWdNuIJdCsRKz97hUwjJD8IUoZDQmt/CYAP7EE6RBIIeODRVEpRIgJBCP6BJ9XgNQqzSDcUByVQoSYUKyIH7/7XCujAUDi6NpVTFHCVZpDTAkopN8E4EXACoEU5S3FVChEiIkEAe+nPXdFAdMAGEO4rk+IqYRpyQrlQgDQiNaryeMdFxVboxAhJhQMVwJ4Sokf72wFMKPY+oQIMaFguAoAFJUonPUZYipiOXX+qFEjGDm9RR8iR4yWgQ1FgZEysJgGxCKAzgBdBZIMAAGqASgEqDoQTYKiCaAyAaqKARWJYl9BySKZ0FZpDLSUqKgfiywZsIFKsO5pQF8lWF81WH8loCsAUaoCmRvITFNGxtexygFANUDTh0EzhoGZw6BZA6AZoxN6XSULohUaAYszdztETkhqYCdmQumoA+uenmrdATuZFWRub5r0LDULiyQbCJkpWgToClh3NVhXNbDPNIzyJGhOH4z5vaB5fUCkYMvlTymQgpUawg5wbiAFrHMmlKP1YJ21AHETaq0kefySLG8aRfrXKmT2AxADGAGjGtjhOqiH6gBFB83tg7GoCzS/L1UewhcYsVaNATXhLfOBeATK0blQ2uYB8TIAZG/dAW/iW7886RmTewHeIIAM8QGkjYIolTRUsCO1UNtqgfIEjKUdMFpPAtFJ9UH2SQqaoRGopthqTGokNSiHmqG0NQGG2cTzb1H4NQCrQRfJ7hYKGbwSlDGCtGNgmROkPUMEytb5ULY3wmg5AWNFO1AeGoIrGGZoAEIDkIGUVIt/aCGQKEvJZEsIyAzASqc7tMyZtnV+LTJzv4oQFhlcSGS1/rxn4NNJFcobDVD2zIFxWnvKEFSbRYUAAEoZQLTYekw2sK7ZUPa1gI1WpARKllEyW4tvElUW6/Npv5vFWwWZkEjW+svSSQXKq3PB9tbBeNPhVB8hBI8KLRwB4mAoUA62QjnalOJYusX3aQB82o30DPbOrifxKWV8aS/AncCL+EKaDUWhPtUCWnwS+nmHAC30Bha07FWmBtjANCh7VoKNVEm+dckcAzI25GIAtrjfLcyxiA+nMRjciXIwAgBg+2ZB7ayEcfEBUJ3t3fApi9AAACjHFkA51AJASbX6YoPPBIFoBL4MQGj1pYpw+xEBBmcMNiPgDMWL+OD6Cmaa9VdAfXwZjLOOwlje4XVbpgSmdghEDMrBU6F0nJIiikX0bAYAuBuBjPS2kR638EfS2bUMwuA8gsEbQeY6ZGRP62HzXgwgBcpLTcBAGYw3tU3pZwdT1wOQAnXvKrDuxkysLzMAJgqs/V3yjjBHkDsMgY/vYfcCljEokjTvFSxFSSS+5SXMcsE7KDvrwYbLoF+yf8qOEmmZkYUphGQE6t6zwQZqU0SySJOLAQA5xP4kf+jFc84a5eG9gIz46f6IzAhgJ7sL8XkjYYdqoT7ZAv2yPUDZ1JtSMfW++mIoUPeeCzY0M0Ugr03NUu7Y4F7GWCbMsn7T9cHVserDPe04XtqCTZkkbf2kbTlTzjqmQX1yKZCcenSYWldMDOq+s8CGZ2QINW4b/Ne1yGztx5gzzZPdkUYmzZPdgkh8sRwA66qC+vRi00tMHUypTrBy6HSwgXpnS8w1oLYhT5E0Mkg7v0LabbON9YPrB1gjQDDDF+aM/RUyf8282JGVhUJi51gIj9iRGVA3LYR+yT736y0xTJlOsHLsNCg9TUJrCufoDz/iMxYDSHeExc4u10P2Ir6VlsX+NkMlu97W1AqPuN9ezl0LA9j+OihVcRhnt7lfcwlhShgA66uHcmKxhPzMTqZCG4DMuUpHeSTEBzIkZTyJXQxBrOtG/PRwKXdtgjEo2xpBswdBzT3u110iKP0QKF4Bte1MroMJfwZg4zyz56WjPyaZbUOccAl9uLDG8gAOI4AQ7nDewMsD8GROEz0HYzBl6rMLkKwbBKrj2e9xgKGVNP2JQTt0NmCUuY/EyDqRtk4j7F4B8B7+ZFzaLfyxhjzFJ70W8W3klngDTw+Quu5U7J+F+F6yeATqM4uRvGpnSq8SRUmPAqntp4KNzLS3/orsl99kMmFTfdRxjPJwx5d6I07uSHvkAfc64H55i/YpYx01ULeW9oqZJRsCsdFpUDqXSMgmEk/4hZC28iJcY3/LDXAVrRmdsjhfDG/EUZ1sHoD3AsTJ+Bdo0tch6OxDprzaCGNhF6i2NCfPlawHUI+uAphiJ7wiIX/BH4a5eBLeA4kGKWu9FSHPzIStdZd4AXD7WQX8PunKPmUGg/q3BWP4JyY3tFJ0AEpPE9jwbCf5mSTt9QtkSCXC5gE8Or2OqcxiXC+06LLW3BqpcXgovsW35JTpizhad8adx5KzTAUml7H2Gij762As7PK67YFE6YVAugalfYVLXJyjIQA+DQD2Tq841i8aga9RHU4mC23SpOf0FeulFZORnIPDUOCoq25uhjG/p+SWYCm55wDqySVgerk8hJAZgqYAtRVAVSQli+tAfyz1C7gbAOA+3s8Pb3q2/oCjNSeJLE18CC08y3gg3hPwHkOM7WXeQJQ56gIYiUDZUQ/jjGPyexFQlJYHMCJQupbAQfz0JDIhX1sONE0HVLMrZPF8ThXQOwp0DCHDNglkIQ/vBWzEN08g69y6hTa8MYihDT/EaSM+V5e/JnB1vLyBQ57JqNsbYZzWXlKzRkuqE6ycXJga8xdbfAh5BmB6OdBc6yS/hRkVwLyaTIdWZfYOMd+p9prR6eiDAI4QK1sHN12PS/B10/XhUl8C5pJxqQ4GIKZB2VXvUiGYKB0DMDSoXa0CieAkPmMp0jdNs9ezwRTURIFp0dzH+pnHub3yvM68KozLOIifpb54TdLrlcnl9dVtjSU1bbpkQiCluxnQTbI6WlNwIQdSpI6ombwNQks6rRwYTthJ5oj9rXDHY+yeAHvnlTlDFc+YHpL6yIRC4Otb+2TrB+SBkQiUPbNgnFoa7xOXjCkrPQszmWxhRYVb318gPwBEVX9j/Qy5j92ndUWmQrbQBny5yz6y63C7XknSrYqVUV5v8HPwQKAkDIAN14KNTpcTxTFdQJDZKssO7kF66Ysqkjw4mU03LuMgMez1Zfu4qe2LzD7kbtW7K8FOVuW20yRFSYRASs+CTMYPkWIu62XKDChhZFp2CwT5HH1xqDKtD0P63WtbaGMKZFMW+H0g2ccxhMldq/ied05hj1tIZYeyexb0WYN+DzppEXwPQCqU3vlmxsOl8wQeiNmXFfFqAofj2Tu71vFtoYtV5hVm+A1VJPDb8ud7/CznVvbOTn3pJuBQ5GPZwdmU3kZAL/N3tdb/pRPQ7qP1iulmBxiZGF+REV0SqtgT/skvGo0j60U6j7JCczWmQTlUW/T/f6xb4EMg1t+Y3449I6mnwHOq5OSIJYGT4gxIct4uz9vnVZhv2eQBO1wLBHx+ULCnQhCDMjAnxReRxH5kXcPAYByYWQ5UmFMhEkaq1R9JZFp9w4zT08cRDEGMua0WRpQ59M9HRh71JEISfgsIpa0Wuuw+BwiBNgA2XAskyrmejPlvSMlPzo4sAYgngRND9tEei/hg5pQGCIQ3jyd+5M5hGLDv6DAMiUeR7SfJFhWWLiMRsK4q0KyhoqozFgQ6BFL6+cfyLuS3yGmR3yKhNfKS/ngFOAJzxLfSkBzT9osMcXlD4I2D35/P5Owx8vQCbpB5GD/7AWCHZ4ACPBoU6FEgljYACYks4vFkcRAddoISUpPX0mly36z9DGF/m0cQdeIMwVbmQmjRo9jqyI7D7SdDIds681hKW20BDzrxCK4HICUVAoGQHn8HuBYfsL2kwmBv4dMGYtYDlzcAnXR09XWjorwCNdXCV6REQ3I1BIlh8PsB9rpSbyB4D34fr9aagIHRIYwkRlEXnQ6VKZJ6Plp7t/om2MmqzDsOAURg+wBseHrmpRJACG24UIhvjdMhkkU0k/hmuNPd24cH/7geT27eiNf374FupKb9VldW4cLV5+HaNVfj6gvfCgbOYEj49TIEXk8xVAJX11bPKnPzBhmhYRj44+vP4Xev/QXPHtiKofgIAEBVFJw2ewGuXHIebjz9KtRGq+U3NR/j0BWw7srA9gNY/PA3Amm6yolFUA+vtk9RsHVkmfAOLte5leQf+ON6fO+hn2BgeMDzvKtaTsWPb/82WpsXSUhu/hqStEGZvMGVpeViHW4/Wz3J/gZhV/tBfOY338f2du9lDadFq/ClC2/AjSuvgs3jpA1MNGpwRimvr1+0D8ap7Tn+g5MD6lc/95Y7iq1EPlBOLAIbMePP9MMo60mtWUl8aRzOPBHhK+u+hx/96h7EE9kXgeroPonfbHwcZ7auwClz5tnJwfcfREPwGjFyC4FknsNG0lTRX/dtxT8++GUc6TuRVf+YnsBTB15B13Af1jSvBmPCfIdcQyECUBkHNXdnPfdkRGA7wWyw1jusyEY8s0Vd++uf4cEnNuR07oHhQdzyzc9jX9tBZ0tubV5ewFU/yEMgsUPNGcyeE2245ZffxGBsJKdr+Pm2J/CTl38rJ7YX2SVgnS4hVQAQXAOIVfkkOlxJuO/IIfzwV/fkdf7+oQF8ce3XuTAE9l9PLyDR1xGOyAzDaQhffnQtBmL5xd93Pv/f2N19RE5s/jyiXMiwvoq8zj8ZoNharaBs8TIgqWXygEAePi0ho0naH6xfh6Se/5fUX9ixBZu2PJ99uFRMywxB1nkWO8qCITyz5xVsPrgtb/11w8BdL27IHDsNkiRlMhNxFYipxedFHlsgPQCLVdqJ4iCPC/G59GhsFH9+5a9j1uWxv/7J2VFNkx5OWVpnU+5r+FTMp2SPvfbMmPV/cv+LGEnGUhmR2BZkxiHI2ED5mHUpBoJpAKOVcnLYSAUJ4ZA2glf3vo7hHONmGZ7f8XeX1p7bbIZAdr1yIr6ZMH82H3htzPqPJGPYdmIfbMROk5tjucw4uLqsPzpmXYqBYD4IszwAgPQ7sQSkx/lB3PLilDFzA7DexT3elX3ExA+Od3VkCA0IXkj4dRslcuscG0JeKO8YKMxMzPZBfgRH3sKnf9yMYyAq7hQIBPJBGIuXZYjuRnzRCKyX0E1j0McQ+/PQDR2kG5KHY3yaJMSWkF/0YB4egQyCToX5tGlS1wVym5DJIMpSGTYaKYguE41gegBdtS88xX9QQmYEDA4vMGd6XUFUqZ8xy5wpLZJdkImtvxv5fYZCDMCc6loc7esc8zU0VM/MZDzDH4+QKC5OmQ0GAtkHSI0AQSAGF1JYabdOqUE4vXkpNHXsDvCsJSuFkR84n+jKnhG4kT+HzvGZ85aOWX9N0bBy9kIz5xHqZJMlgkmlYGqdVO0kcRAfAvEF0hmEadFqXLBs9ZhVufKsi22G5ZiykO0ZQTYv4HiOkSm7etkFY9b/gvkrMK2syp3g8CmLBzKahsI1L4HZGP8MwDYvBpJW1pIBYsv6mWs+NKabt6SxGVedcYn3cwC/U6qlc4K46yExDVyz7AK0zmoa0zV89uz3mCkXgpMog1TGEipQwP94orZgegCDCWQX0rJW1rEB5y5eifddcHVeKmiqhu/d+EVoTPFJdo68bmVe1yR6OiKoTMG3rrgVmpJf6/uPy9+KcxqX5Uh6ssusRECXSwym1jA8iE9ZiG/fvv2+23DB0txCIVVR8Z0PfB5vWrIqcyzdblzOkAgC4SHIkd0QeKM2DenNTSvw7cs/DoXl9ldeOH8lvnXxzWYuT9LzdbTCjEhNNNR//ezFdxRbiVyhtM8DG7EmYDHbjz3j9puByhS865y3omeoH68d3g1ysMCOupoZuPtjX8c7zlojeFOS5wE7ed1+HaNEgszg63F1CFg5ZzFW1i/GpoNbM0913e4dU/ChlVfgrrd9GhFFg534vCH4ID0noxnDMFoK82xlIsFiB7/q/Y9PQmhb3wSlc659fr81JTotg1NuWybRmjZtlQGvte3B3X/6JTbueB6Do/YlURbOmY9rz30rbllzPWoquGUBeZKLeVcDkMm4Vl4M4RxGwqUNSp9jIDaEe156FL/duQkHe4/b9K8pq8SaBatx6+p3YsWshRLdTOVFPSHo7LKPsegEkle8ke2vm3QIqAGcDeXEfDuxHV9+zBDb+ekjocwUpX4Z4skEDnYeRUd/F6KRCObVNmDezDlORfg7JzMAKy8jPmStvvCbjfziPsikj/R34thAJ2KJOOorZ2LBjAaUKdzwMa8bBB2zkV4iM1o6kLx8p+f/NhkRzAdhip4ih+0Bl/mk13riayM/nzfry/Lmb5miobW+Ga31zRm5IblP+RiAo5WVkVyUuxiCC/kBYH7NLMyvnmWXW+eHJJ2+Fpe6fLl47SBANURhIBDIwVsqG+VaUQnBpZtQjyA3AK+0TQlZnicjl/dqSf20/gTHCJCtvwGfaZHc2Yjuuxygyuxv001GBNIAEI1lPEA6BLIYzf+a4Mku8wKAN+llRpCrAYjG4PdXbPG5mN9OcvKR5pTNi+ge5ZXene/JikCGQFQ2gvRcIEt/a86PW6tPggximjuBjPC8THbLxmIAIOnojtQQwO/H7cOfU5aWGUJORBfqCveBqmIuN2ZyI5AegMpHM6TIGvogQ3TeE0BIQ5DnpBCX8GsA4NJZW3/uVzyHSH7Z+XIxCl/7OetSVcLnzZpcCKQHQHTEJD9xrbxbJxjupHcYgOkqxsUAYCezVcd3OCQe36ex5WwUkmvJ6h0IqBzlBYFBMD1A5TDAdIA8nn6SxBAgSct+xXRWhbgECTKXURpPojsMxYXsgFCPKxurUdiOL1yfWFfVQdWB7QMEEAqBqgbA+qd7jwCRKGMpshTSAEjIyAzAyufycCx9DB8tvVfZeHoHs5xmDgd4aUQKpuI0vR+sfxps63rKwh/RE8DHr5j2VIRPk1PuNTrjIJ8Pcrvlc/ECcEnn6h3McqobRFB5FEwPAIBqBux/jNXkE+yGYBU5DEAyAuRn+NOhCJ/OZgDI6Cj1BtzOfsifjxfgzyem/RqF7XpMAwgogmsA0/tMssPDELjyXD2ALO9QQpYne5mrAQhl4Mog1PWbz+YFLH1ySfswBKoL5sK4QFBHgQBQbS9A3DiozBAI9lY+n9DH75PgtMynAbjWF+rIZPl4AUsXm8HkkHbzDoxgzB5wuSGTH8H1ANEYaNogWH8N7K1/ugZnFFw/ga/mN/YXZW7/tW/y+qjnum8hvIBQL5enyIJ3oLoBoDyYzwCAABsAABizO6H28R+vkJDekqfBeQaZ3Zjp7pF+7Ow8hMpIFCvqF2V/68qN2L7KCkB8IZ80Eth+8iCG4zEsm9mEmVHzPhX4KbIxvxdBRmBDIACgOSeBPQuzkD5b8824qgTDMPDdTQ/h3pcfRcJIrR00b9ps3HnFp3DxgjN8KCXJuJFeLCuIMRA2tW3DF575KY4OngQARBQNt6y8Gl86+31QwH0ppgBPkWl+j+QCgwP1q5+98I5iK5EvqCIGdecSSAN3aezObD+yoh889zDWvvAIDG7RqYHYMH63cxPKlAjOmXsqmKt3cWbtMjfSm4kxegEiAz/Z8jt8/pmfoj+e6ZgaZOCljl0gAs6fuzw38nsZBSMkL90T2NchgYCuCpHeInFQbQ+kbp2fVCaVk+Nww/FRrHv5d9IbpRsGvvPsg7j1sf/AUGzE9Rj2zft87mWizEx4kH8oMYJP/O+P8N0Xf2kzXh7rtj+G4cQoHHF+ruS31GnoBaLxif/fC7gF9KX4DIxTjrmQBoI8Wxlhf/dRjCS8H+n/YfffcNUvPo8tx3fLSQ7J+SCcE1w5XOQi8T2M4+8du3HlI/+Cxw8876n7SDKO/b3HhHNaOuZuCEbL2FelKzZKwACOwE4S/4QXy6e7fTxOwP6eo7j24f+LH/7t4dT3BTwbGa9zesizEj/V0f3+i+vx7t9/DQf6jsMPpkerOWNF7uTP7ARjSfBeghcR7BAIBKoYBc3qSuX9tKrgd7eTs6lmNs5saPF145KGjh8+/zAuf+hzePbQVgnR/RihW5mLzNIdhE1tr+Kt62/Hj//+CJLm1yyz4cxZS9BUNct5j3Ihv1nfaOoBVVszQIO7sdj+L1iXFlgoexZAe3lVRsC4hOeDLWeneHfXEbzn119B94j31yJFXLXkPHzhvPejta4pQxYA6Yx4l8mjXCQdJ9vV1YY7X/4VnjjwYk76zSyvwSNXfg2t0+eZx3MalV/yA0DysjdgrDiWkw6TESVhAIiVoey3lwOGmspLH2xlHwGy0NbfiZsf/x52dB7ISQ2FKXjbonPwz2e9G6fXL3FW8EN6Xs7V39KxBz/Z8ns8efAlZFu7SMTymQtw31s+h6bq2RJSAzlPoVB1xG9+LtAPwCyw2P7bg28AALTNZ0DZf0p2wovlsjpIfTnlC0/9J363O7/PKC2ra8b1p16Kf1hyPuZWm0uxe3kBiTEcHTyJP+zbjPW7/oJd3W156fGuRefjzjd/DBWa+E0F+PMCknrGyiNIXha8JVBkKBkDYL01iPzhUqTX+QH8tf5SeUZw39Y/4Dubf4GYnn9rt6R2Hi5qWoXldQuxtK4Jp9TMwczymvTzBIMM9IwM4vBAB3Z1t2HHyQPYdGQb9vXmH2JE1Qi+fNb78dFTr0wJ3Mhu5XPwAokPvgCaFdwZoDxKxgAAQPvT+VA66pC99RcyWWZ97uo6jE//eS12nMwtJMqGqkg5CIThLEOvuWL5zAVYe9En0TpjvpzsrgT3KkuljeZuJN+9paD6FhMstv/zJWMAyuFGaM+ckxHkEf+7WUPCSOIHL63HT7c8iqRRmM8rFRoa03Drymtw2+nvQYSZy5V7tfp+vABg7/y+ayuMhSfH90ImECVlACCGyGOXgPVOS+XzjP+9sL/3GO547gFsPDy5WsELGpfjG+d+KHurL+ZzKKNZg0h84Pmc79lkRmkZAAClrQHaxnP8k92nBxDxxIEX8N0X/ht7xxCnFwItM+biS6vfhyuazs6N+G55Dy+QvHYrjIWF+TLlZAGL7b+tpAwAALQnz4fSPssuzDP+94JBBp46vAU//vsjePXEvvwPlAeW1TbhE8uvwbWLLoQK8wN1kpGk/MjO5c20Mb8HyetfGbfrKRZK0gBY5wxE/nghUi/M5z8C5BdEhE1Ht2H9rqfxxMGXxjRi5IVytQxXNp+N6xdfgovmrgCzvpEMeBM9p7ykDITEDS+C6nN7OBgEsNj+z5WcAQCAtvEcKIcaM4ICxP9+0B8fwmP7NuOpti3YfPx1DMSHs+/kgZqyCpzfsByXzTsDb194HmoilRwx4Z/YoiwHwzCWHkfyH7aP6TomK1hsX2kaABsuR+S3lwLxMlMgq5RVkCPstzKp69jSuRcvn9iNfb1HsbvnKA4OtKN7VN6S1pVPQ3NNPZbOmI/F0xtx9pxWnFG3GJqicofPEurIZGPxAmVJJD682Zz3U3ooWQMAAGVXM7TnVo1L/O8bJMkQMBAfwVByBABQpVagpqzCVm7fxUNeUOI788krt8NY7m+maRAR6Fcis8FoPQTjYAOUo/zXXbyutxAWQZ5ZS1YTqUBNpDxTh0iyj4zgbnJZ7I78yG91fE/phnHacZeLKA0E/n0ATzCCftFWIBJHfm9w5bPlcnzYCeiow5eZFXJ5e8yrjlceBESS0K/ckVlWpkShlUkohIEAAAiBSURBVPblAVQ5iuR5O6A9Y73Qbl4xN4CSERTkjJ5Zp5zk9WStuJvcd4svk8kMDUhethNGTWnG/TxKOgSyoLccBuucBnXHIo9a43QfyCUjJTyXcJDeTPg1Blk9T+PI5PWzDkFfHvy5/n4Q6HWBckHyzTvAumugHJvlUiOLB/BYCMIJH17AlwcwE7kYwxiIDwKM5i4kL90tUbg0Udp9AB6MkLz8FVD1sM/4nNvgUVbMfgDE+i4y275cHSFP04eRfPu2ko/7eUyJEMgCRWNIvO0llD16PpDgnV8e8b/nbfPhAWxyLy/gFhLJQh8zkVUmyUeTSFy7FVQRzK895oup4wFM0Kw+JK55HtD41RwK2frn6gFk9f2UCTJI5A6ZxFOAgEgSife8AppdelMdsmHKGQAAGPU9nBFkI6zLhmx1cjEOHwaRLfTxNAaPfSM6Ev9nC4y5fYW9yQFBYL8QM1YY9d1IXP08Io+/SQiHODiGSgXkcutIkpHtT1xCLCeuAknkuco0HYl3vwJjfk9u11JCmJIewILR2I3E1S8CZYlx8AJuHiAHLwBZmdt+svouMgIomkDiupdhNPUU+K4GC2x076emqO1nwPqqEHn8HLCeGqHAx85+757MA8j2JyHhaMHNhG+5U0YzB5G49u+gurHNVC0FTGkPYIGmDyF+3bMwFnT4bN39bAXwAGK5Wz/AEfPD5TgEY0En4h94PiS/iSnzICwrIjoSV78E7a+nQd26MLd9/XgBvx7AJiNnOXEVZK09L7d5E4J+9qHUQ66AftJ0PDClngNkBSMkL9oOo7kD2lNngA2W+9vP9RaSZ9YpkxA7nc81JMrUp+pRJK94vSQWsy002OjefxoGUFFsRSYdYhFoz50Kdfsp2esWqx8gLbMbg7G0HYkrdgAVwV/GcBwQ0wDWC1BoACKiCSTXbIOxoAPaxpVgQx7eYCwewCb38gAu5S7egapGkbxqB4zFwV/DfxzRr4GMPjA0Zq87NWEsakf8lE6oWxZCe3GJ+zODQvYDxHpeBiEaQ0SHftZBJN+8H4hOzgW8JhEGNMbQE/YCskDToZ+zF8ayo1BfXAJ1exNgCANofrxAVg/AZXLtB6g69FVHoZ+/DzQF5vEXBEQDGoA9AN5cbF2CAKoZQfKy16Cfsxfqy4ug7pif8Qhj6QdkGwkS6/BlZUnoK49CP+9ASPxcwVivRqDSXO9iHEHThpFcsx3JC3ZB3T4f6mvNYF3VLkYwPv0AqhuEfmYb9JVHwlAnXzDs1QD22lSdDzRmlCWgrz4AffUBKMdnQNkxH8qeBrChqPs+YxgJoqoYjKXt0FceAzX2uu8bwh8M7GJDr3+sUY0oU+P9t4kAAcqxWih7G6AcnAXWOc0lfHHuJ6tA9X0wFpyE0XICxtyeklqYtvhg72QAMLrnE68DOLXI2pQmRsugtNVCOVYL1j4dSvt0YDTCVeBCnvI4jIZ+UEMfjHm9MJq6S+IzRJMWir7U7MGx/wEoNIDxQHkcRksHjJaOtIgNRsG6qsB6Up9lpdpB0KwhUFVhP5QRwgvUG13Uu880AP1JgN1WXIWmDqh6NLXUYHNpLTUeKBCeZmyDrgBAVItvAjD13ocLMXWh4OnUDwC28IFRgP2quBqFCDFxYGRsBLjp0AYZ9ykMNxdPpRAhJgyHy5bc+zrAvRBT2XrPCyBsK55OIUJMDAj4BWOp4Tf7hBYF9xZFoxAhJhAKGb+w0rbHKnTgw+WxZGQfgLkTrlWIEBMAAr1c0XJf+lu6Ng9gdoa/b3+PNNzCrXQ2BuV+cHC8FB+twjoA4btzIUoRHdHyqgd4gcMA2Nx7hgF8s+imGm7hVvjtB6zpR6nvUpmQLosSben9TwBbZWUhQgQRBHRHDeOnolxqAIxt0A2F/RPyXjgz3MJtcm0Kw51s2f2O2Q6uC2NVLrn3bwz0gFt5iBABwp4yVPxIVuC5MlxZxLgNhEPjo1OIEBMEBZ9mLWulU22zvl4xsuvDFzGmPA1ALbhiIUKMMwh4uKL1/ve7lWddG7Ri6QPPEvDtwqoVIsSE4LiuKZ/1quBrbdDyo6f8++i8tksBuqggaoUIMf7QoeCG6kX3dXhV8v2Gaf8bN9ZFVHUzgJYxqxYixHiD4d8qWn7279mr5YDRnTctJUZ/AzAzb8VChBhvMDxZ3tJ8NWN3GNmq5vR9gPJl9+8C6F0AwpdXQ0xKENi2cjXyXj/kB/JcZGN094euIWK/BuCxAE6IEBOOfXoSF1Yvf6Dd7w55rzIzuvND7yDGNgAoy/cYIUIUEMeZQheVt/x8Xy475f2JpPJlP3+UEd4JIFyQMkSxcYDpuCRX8gMFWGdsZOdH1oAZGxB2jEMUAYzhlaQWuSbbcKfr/oVQYnTvB5aQrj6KcHW5EBMJxp4sN5TrZJPcfB+iULrQzptqRqD/F2P09kIdM0QIFxBj+I9oy8hXGNugj+VABV1qleg6dWRXxe2M4esIR4hCjA+Og3BDxbIHny7EwcZlreHYzhtX6QwPMWDVeBw/xJTFr/RI4jPVi36ZV7wvw7gttk07risbVcu/BobbEXqDEGPDLsbYp8pbH/xzoQ887qvNj7zx4QWA/h0wvHcizheipNAFxr5fnhz5IVu+IT4eJ5gwQg7vuvFcRvQ9AJdO1DlDBBQMHUTsBxX6yN1s+YbB8T3VBGPo9Q+sVlT6ZxB7HwCfn2IPMUXwMgPuj1bFHmBNG0ayVx87ihaSDOz5yGwtmbyZga4jhjOLpUeIouMwGP2XwpSHoq0PvTHRJ58UMfnIjhtPYYrxDlLwDhAuBBB+ub5EwYAeAM+AaCMztI3R5T/fUWR9JheIrlPje8pbddJPV0g5w2C0nBHqAMzgttBAJiVYDKBBAH0M6CdgAGC7CdilwthNUHZGl8b2jvXhVSHx/wGHVsNGMvfmRQAAAABJRU5ErkJggg==" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="mochi" />
+
+  <!-- Fonts: Fredoka (cute rounded display) + Hanken Grotesk (clean body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet" />
+
+  <style>
+/* ============================================================================
+   mochi — design system
+   A "toy-like productivity" aesthetic: fat rounded type, soft pastel surfaces,
+   sticker badges, springy motion, ink-black actions, one hot accent.
+   ----------------------------------------------------------------------------
+   EDIT ME: Almost everything you'd want to re-theme lives in :root below.
+   Change the palette, radii, shadows, or fonts and the whole app follows.
+   ========================================================================== */
+
+:root {
+  /* —— Brand palette (pulled from the reference UIs) —— */
+  --cream:      #FBF7EF;   /* app background */
+  --paper:      #FFFFFF;   /* cards */
+  --ink:        #1B1A17;   /* text + primary buttons */
+  --ink-soft:   #4A4843;
+  --muted:      #8C887E;   /* secondary text */
+  --line:       #ECE6D8;   /* hairline borders */
+
+  /* Pastels (surfaces / accents) */
+  --butter:  #F7D85B;
+  --butter-2:#FCE9A0;
+  --pink:    #FF8FC8;
+  --pink-2:  #FFD3EA;
+  --coral:   #FF6B5E;
+  --sky:     #A9C9F0;
+  --sky-2:   #DCEBFB;
+  --sage:    #BFD08A;
+  --sage-2:  #E3ECC4;
+  --grape:   #C7B3F0;
+  --grape-2: #E9E0FB;
+  --peach:   #FFB07C;
+
+  /* The hot accent used for energy / focus / CTAs that aren't ink */
+  --accent:   #FF4FA3;
+  --accent-2: #C9398F;
+
+  /* —— Shape & depth —— */
+  --r-xs: 10px;
+  --r-sm: 14px;
+  --r-md: 20px;
+  --r-lg: 28px;
+  --r-xl: 36px;
+  --r-pill: 999px;
+
+  --shadow-sm: 0 2px 6px rgba(27,26,23,.05);
+  --shadow:    0 8px 24px rgba(27,26,23,.08);
+  --shadow-lg: 0 18px 50px rgba(27,26,23,.14);
+  --shadow-pop:0 10px 0 rgba(27,26,23,.12);   /* "sticker" lift */
+
+  /* —— Type —— */
+  --font-display: "Fredoka", ui-rounded, system-ui, sans-serif;
+  --font-body: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+
+  /* —— Motion —— */
+  --spring: cubic-bezier(.2, .9, .25, 1.1);
+  --ease: cubic-bezier(.2, .6, .2, 1);
+
+  --nav-h: 76px;       /* mobile bottom nav */
+  --rail-w: 244px;     /* desktop side rail */
+  --header-h: 64px;
+  --content-max: 980px;
+}
+
+/* ===========================  RESET  ==================================== */
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+html, body { height: 100%; }
+body {
+  font-family: var(--font-body);
+  background: var(--cream);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+img, svg { display: block; max-width: 100%; }
+/* Safety net: inline icons must never stretch to fill a flex parent.
+   Components that want a different size set width/height explicitly.
+   The mascot (.mascot-wrap svg) is intentionally exempt. */
+svg { flex: none; }
+/* Default size for any icon not inside a component that sets its own. */
+.prod > svg, .stack svg.loose, .row > svg { width: 20px; height: 20px; color: var(--muted); }
+.command > svg { width: 22px; height: 22px; color: var(--muted); }
+.result__label > svg { width: 18px; height: 18px; }
+button, input, textarea, select { font: inherit; color: inherit; }
+button { cursor: pointer; border: none; background: none; }
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+::selection { background: var(--butter); color: var(--ink); }
+
+/* scrollbars */
+* { scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+*::-webkit-scrollbar { width: 10px; height: 10px; }
+*::-webkit-scrollbar-thumb { background: var(--line); border-radius: 99px; border: 3px solid var(--cream); }
+
+/* ===========================  BOOT SPLASH  ============================= */
+.boot {
+  position: fixed; inset: 0; z-index: 9999;
+  display: grid; place-content: center; gap: 18px; justify-items: center;
+  background: var(--cream);
+  transition: opacity .4s var(--ease);
+}
+.boot.hide { opacity: 0; pointer-events: none; }
+.boot__blob {
+  width: 84px; height: 84px; border-radius: 46% 54% 58% 42% / 52% 44% 56% 48%;
+  background: radial-gradient(circle at 35% 30%, #fff7, transparent 45%), var(--pink);
+  animation: morph 2.4s var(--ease) infinite, bob 1.6s var(--ease) infinite;
+}
+.boot__word { font-family: var(--font-display); font-weight: 700; font-size: 28px; letter-spacing: -.02em; }
+@keyframes morph {
+  0%,100% { border-radius: 46% 54% 58% 42% / 52% 44% 56% 48%; }
+  50%     { border-radius: 58% 42% 45% 55% / 42% 58% 42% 58%; }
+}
+@keyframes bob { 0%,100%{ transform: translateY(0) } 50%{ transform: translateY(-10px) } }
+
+/* ===========================  APP LAYOUT  ============================== */
+#app { min-height: 100%; }
+
+.shell {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-height: 100dvh;
+}
+
+/* Header */
+.header {
+  position: sticky; top: 0; z-index: 40;
+  height: var(--header-h);
+  display: flex; align-items: center; gap: 12px;
+  padding: 0 16px;
+  padding-top: env(safe-area-inset-top);
+  background: color-mix(in srgb, var(--cream) 88%, transparent);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.brand { display: flex; align-items: center; gap: 10px; }
+.brand__word { font-family: var(--font-display); font-weight: 700; font-size: 24px; letter-spacing: -.03em; line-height: 1; }
+.brand__dot { color: var(--accent); }
+.header__spacer { flex: 1; }
+.header__sub { font-size: 12.5px; color: var(--muted); font-weight: 600; }
+
+.iconbtn {
+  width: 42px; height: 42px; display: grid; place-content: center;
+  border-radius: var(--r-pill); background: var(--paper);
+  border: 1px solid var(--line); color: var(--ink);
+  transition: transform .15s var(--spring), background .2s;
+}
+.iconbtn:hover { transform: translateY(-1px) rotate(-3deg); background: var(--butter-2); }
+.iconbtn:active { transform: scale(.94); }
+.iconbtn svg { width: 20px; height: 20px; }
+
+/* Content area */
+.content {
+  width: 100%; max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 22px 16px calc(var(--nav-h) + 28px);
+}
+
+/* ============= Navigation: bottom bar (mobile) / side rail (desktop) ==== */
+.nav {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+  height: calc(var(--nav-h) + env(safe-area-inset-bottom));
+  padding-bottom: env(safe-area-inset-bottom);
+  display: flex; align-items: stretch; justify-content: space-around;
+  background: var(--ink);
+  border-radius: 26px 26px 0 0;
+}
+.nav__item {
+  flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 3px; color: #ffffff8c; font-size: 10.5px; font-weight: 600;
+  transition: color .2s; position: relative;
+}
+.nav__item svg { width: 23px; height: 23px; }
+.nav__item.is-active { color: #fff; }
+.nav__item.is-active::after {
+  content: ""; position: absolute; top: 8px; width: 5px; height: 5px; border-radius: 99px;
+  background: var(--accent);
+}
+.nav__fab {
+  flex: 0 0 auto; align-self: center; margin: 0 4px;
+  width: 56px; height: 56px; border-radius: var(--r-pill);
+  background: #fff; color: var(--ink);
+  display: grid; place-content: center;
+  transform: translateY(-16px);
+  box-shadow: 0 8px 22px rgba(0,0,0,.28);
+  transition: transform .2s var(--spring);
+}
+.nav__fab:hover { transform: translateY(-19px) rotate(90deg); }
+.nav__fab:active { transform: translateY(-12px) scale(.92); }
+.nav__fab svg { width: 26px; height: 26px; }
+
+@media (min-width: 900px) {
+  .content { padding: 30px 36px 60px; margin-left: var(--rail-w); max-width: calc(var(--content-max) + var(--rail-w)); }
+  .header { padding-left: calc(var(--rail-w) + 28px); }
+  .nav {
+    top: 0; bottom: 0; right: auto; width: var(--rail-w);
+    flex-direction: column; justify-content: flex-start; align-items: stretch;
+    border-radius: 0; padding: 20px 14px; gap: 4px;
+    border-right: 1px solid #ffffff14;
+  }
+  .nav__brand { display: flex; align-items: center; gap: 10px; color: #fff; padding: 6px 12px 18px; }
+  .nav__brand .brand__word { color: #fff; font-size: 26px; }
+  .nav__item {
+    flex: 0 0 auto; flex-direction: row; justify-content: flex-start; gap: 14px;
+    padding: 12px 14px; border-radius: var(--r-md); font-size: 14.5px;
+  }
+  .nav__item svg { width: 20px; height: 20px; }
+  .nav__item.is-active { background: #ffffff14; }
+  .nav__item.is-active::after { display: none; }
+  .nav__fab {
+    order: -1; transform: none; align-self: stretch; width: auto; height: 48px;
+    border-radius: var(--r-md); flex-direction: row; gap: 10px; font-weight: 700;
+    font-family: var(--font-display); margin: 0 0 6px; box-shadow: none;
+    background: var(--accent); color: #fff;
+  }
+  .nav__fab:hover { transform: translateY(-1px); }
+  .nav__fab .fab-label { display: inline; }
+}
+@media (max-width: 899px) { .nav__brand, .fab-label { display: none; } }
+
+/* ===========================  TYPOGRAPHY  ============================== */
+.display { font-family: var(--font-display); font-weight: 700; letter-spacing: -.03em; line-height: 1.02; }
+h1.page-title { font-family: var(--font-display); font-weight: 700; font-size: clamp(30px, 7vw, 46px); letter-spacing: -.035em; line-height: 1.0; }
+h2.section { font-family: var(--font-display); font-weight: 600; font-size: 21px; letter-spacing: -.02em; }
+.eyebrow { font-weight: 700; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.lead { font-size: 16px; color: var(--ink-soft); }
+.tiny { font-size: 12.5px; color: var(--muted); }
+.italic-accent { font-style: italic; }
+
+/* ===========================  BUTTONS  ================================= */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+  height: 48px; padding: 0 22px; border-radius: var(--r-pill);
+  font-family: var(--font-display); font-weight: 600; font-size: 15.5px;
+  transition: transform .16s var(--spring), box-shadow .2s, background .2s, color .2s;
+  white-space: nowrap; user-select: none;
+}
+.btn svg { width: 19px; height: 19px; }
+.btn:active { transform: scale(.96); }
+
+.btn--ink { background: var(--ink); color: #fff; }
+.btn--ink:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.btn--accent { background: var(--accent); color: #fff; }
+.btn--accent:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(255,79,163,.35); }
+.btn--ghost { background: var(--paper); color: var(--ink); border: 1px solid var(--line); }
+.btn--ghost:hover { background: var(--cream); transform: translateY(-1px); }
+.btn--sm { height: 38px; padding: 0 16px; font-size: 14px; }
+.btn--block { width: 100%; }
+.btn[disabled] { opacity: .5; pointer-events: none; }
+
+/* Sticker chips (tone, type, segment selectors) */
+.chip {
+  display: inline-flex; align-items: center; gap: 7px;
+  height: 38px; padding: 0 15px; border-radius: var(--r-pill);
+  background: var(--paper); border: 1.5px solid var(--line);
+  font-weight: 600; font-size: 13.5px; color: var(--ink-soft);
+  transition: transform .14s var(--spring), background .2s, border-color .2s, color .2s;
+}
+.chip:hover { transform: translateY(-2px) rotate(-2deg); }
+.chip.is-on { background: var(--ink); color: #fff; border-color: var(--ink); }
+.chip svg { width: 15px; height: 15px; }
+.chip-row { display: flex; flex-wrap: wrap; gap: 9px; }
+
+/* day pills like the reference audience-flow screen */
+.daypill {
+  width: 40px; height: 40px; border-radius: var(--r-pill); display: grid; place-content: center;
+  background: var(--paper); border: 1.5px solid var(--line); font-weight: 700; font-size: 12px;
+  transition: transform .14s var(--spring);
+}
+.daypill.is-on { background: var(--accent); color: #fff; border-color: var(--accent); }
+.daypill.is-ink { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+/* ===========================  CARDS  ================================== */
+.card {
+  background: var(--paper); border: 1px solid var(--line);
+  border-radius: var(--r-lg); padding: 20px;
+  box-shadow: var(--shadow-sm);
+}
+.card--pad-lg { padding: 26px; }
+.card--flat { box-shadow: none; }
+.card--tint { border: none; }
+.tint-butter, .card.tint-butter, .tile.tint-butter { background: var(--butter-2); }
+.tint-pink, .card.tint-pink, .tile.tint-pink { background: var(--pink-2); }
+.tint-sky, .card.tint-sky, .tile.tint-sky { background: var(--sky-2); }
+.tint-sage, .card.tint-sage, .tile.tint-sage { background: var(--sage-2); }
+.tint-grape, .card.tint-grape, .tile.tint-grape { background: var(--grape-2); }
+
+/* Hero card (Home) */
+.hero {
+  position: relative; overflow: hidden;
+  background: var(--butter); border-radius: var(--r-xl);
+  padding: 30px 26px; color: var(--ink);
+}
+.hero__blobs { position: absolute; inset: 0; pointer-events: none; }
+.hero h1 { position: relative; }
+
+/* ===========================  FORMS  ================================== */
+.field { display: block; margin-bottom: 16px; }
+.field > label { display: block; font-weight: 700; font-size: 13.5px; margin-bottom: 7px; }
+.field .hint { font-size: 12px; color: var(--muted); margin-top: 6px; }
+
+.input, .textarea, .select {
+  width: 100%; background: var(--paper); border: 1.5px solid var(--line);
+  border-radius: var(--r-sm); padding: 13px 15px; font-size: 15px;
+  transition: border-color .2s, box-shadow .2s, background .2s; color: var(--ink);
+}
+.input::placeholder, .textarea::placeholder { color: #b7b2a6; }
+.input:focus, .textarea:focus, .select:focus {
+  outline: none; border-color: var(--ink);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--butter) 60%, transparent);
+}
+.textarea { resize: vertical; min-height: 96px; line-height: 1.55; }
+.select { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%238C887E' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 40px; }
+
+/* The big "command" input on Home */
+.command {
+  position: relative; display: flex; align-items: center; gap: 10px;
+  background: var(--paper); border: 2px solid var(--ink);
+  border-radius: var(--r-pill); padding: 8px 8px 8px 20px;
+  box-shadow: var(--shadow);
+}
+.command input {
+  flex: 1; border: none; outline: none; background: none; font-size: 16px; padding: 8px 0;
+  font-family: var(--font-body);
+}
+.command .btn { height: 44px; }
+
+/* Range slider */
+.range { width: 100%; -webkit-appearance: none; appearance: none; height: 8px; border-radius: 99px; background: var(--line); }
+.range::-webkit-slider-thumb { -webkit-appearance: none; width: 24px; height: 24px; border-radius: 50%; background: var(--ink); cursor: pointer; border: 4px solid #fff; box-shadow: var(--shadow-sm); }
+.range::-moz-range-thumb { width: 24px; height: 24px; border-radius: 50%; background: var(--ink); cursor: pointer; border: 4px solid #fff; }
+
+/* Toggle */
+.toggle { width: 50px; height: 30px; border-radius: 99px; background: var(--line); position: relative; transition: background .2s; flex: 0 0 auto; }
+.toggle::after { content: ""; position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%; background: #fff; transition: transform .2s var(--spring); box-shadow: var(--shadow-sm); }
+.toggle.is-on { background: var(--accent); }
+.toggle.is-on::after { transform: translateX(20px); }
+
+/* ===========================  LAYOUT HELPERS  ========================= */
+.stack { display: grid; gap: 16px; }
+.stack-sm { display: grid; gap: 10px; }
+.row { display: flex; gap: 12px; align-items: center; }
+.row-wrap { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.between { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.grid-auto { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 14px; }
+.spacer { height: 18px; }
+.mt { margin-top: 18px; } .mt-lg { margin-top: 28px; }
+.flex-1 { flex: 1; }
+@media (max-width: 600px) { .grid-3 { grid-template-columns: 1fr 1fr; } .hide-mobile { display:none !important; } }
+@media (max-width: 460px) { .grid-2.collapse, .grid-3.collapse { grid-template-columns: 1fr; } }
+
+/* ===========================  TILES (KPI)  ============================ */
+.tile {
+  border-radius: var(--r-md); padding: 16px; border: 1px solid var(--line);
+  background: var(--paper);
+}
+.tile .tile__k { font-family: var(--font-display); font-weight: 700; font-size: 28px; letter-spacing: -.02em; }
+.tile .tile__l { font-size: 12.5px; color: var(--muted); font-weight: 600; }
+.tile .delta { font-size: 12px; font-weight: 700; }
+.delta.up { color: #1f9d57; } .delta.down { color: var(--coral); }
+
+/* ===========================  BADGES  ================================= */
+.badge {
+  display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 99px;
+  font-size: 11.5px; font-weight: 700; background: var(--cream); color: var(--ink-soft);
+}
+.badge.season { background: var(--sage-2); color: #5e7034; }
+.badge.hot { background: var(--pink-2); color: var(--accent-2); }
+.badge.ink { background: var(--ink); color: #fff; }
+
+/* sticker star badge (like reference) */
+.sticker {
+  font-family: var(--font-display); font-weight: 600; font-size: 13px;
+  display: inline-grid; place-content: center; padding: 14px; color: var(--ink);
+  background: var(--pink);
+  clip-path: polygon(50% 0,61% 12%,76% 6%,79% 23%,95% 25%,88% 40%,100% 50%,88% 60%,95% 75%,79% 77%,76% 94%,61% 88%,50% 100%,39% 88%,24% 94%,21% 77%,5% 75%,12% 60%,0 50%,12% 40%,5% 25%,21% 23%,24% 6%,39% 12%);
+}
+
+/* ===========================  OUTPUT (AI results)  ==================== */
+.result {
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-lg);
+  padding: 18px 18px 14px; box-shadow: var(--shadow-sm);
+  animation: popin .4s var(--spring) both;
+}
+.result__head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.result__label { font-family: var(--font-display); font-weight: 600; font-size: 14px; display: flex; align-items: center; gap: 8px; }
+.result__tools { display: flex; gap: 6px; }
+.result__body {
+  font-size: 15px; line-height: 1.65; color: var(--ink); white-space: normal;
+}
+.result__body[contenteditable="true"] { outline: none; border-radius: 8px; }
+.result__body[contenteditable="true"]:focus { box-shadow: 0 0 0 3px color-mix(in srgb,var(--butter) 60%,transparent); }
+.result__body h3 { font-family: var(--font-display); font-size: 16px; margin: 14px 0 4px; }
+.result__body strong { font-weight: 700; }
+.result__body ul, .result__body ol { padding-left: 20px; margin: 6px 0; }
+.result__body li { margin: 3px 0; }
+.result__body p { margin: 8px 0; }
+.minibtn {
+  width: 32px; height: 32px; border-radius: 9px; display: grid; place-content: center;
+  background: var(--cream); border: 1px solid var(--line); color: var(--ink-soft);
+  transition: transform .14s var(--spring), background .2s, color .2s;
+}
+.minibtn:hover { transform: translateY(-1px); background: var(--butter-2); color: var(--ink); }
+.minibtn svg { width: 16px; height: 16px; }
+
+/* tweak toolbar under results */
+.tweaks { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
+.tweak {
+  padding: 6px 12px; border-radius: 99px; font-size: 12.5px; font-weight: 600;
+  background: var(--cream); border: 1px solid var(--line); color: var(--ink-soft);
+  transition: transform .14s var(--spring), background .2s;
+}
+.tweak:hover { transform: translateY(-1px); background: var(--ink); color: #fff; }
+
+/* ===========================  PRODUCTS  =============================== */
+.prod {
+  display: grid; grid-template-columns: 44px 1fr auto; gap: 12px; align-items: center;
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-md);
+  padding: 12px 14px; transition: transform .14s var(--spring), box-shadow .2s;
+}
+.prod:hover { transform: translateY(-2px); box-shadow: var(--shadow-sm); }
+.prod__emoji { width: 44px; height: 44px; border-radius: 13px; display: grid; place-content: center; font-size: 22px; background: var(--cream); }
+.prod__name { font-weight: 700; font-size: 14.5px; }
+.prod__meta { font-size: 12px; color: var(--muted); }
+.prod__score { font-family: var(--font-display); font-weight: 700; font-size: 18px; }
+
+.scorebar { height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; margin-top: 6px; }
+.scorebar > i { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--sage), var(--accent)); }
+
+/* recommendation card */
+.rec { border-left: 5px solid var(--accent); }
+
+/* ===========================  CHARTS  ================================= */
+.chart-wrap { position: relative; }
+.chart-wrap svg { width: 100%; height: auto; overflow: visible; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--ink-soft); font-weight: 600; }
+.legend i { width: 11px; height: 11px; border-radius: 4px; display: inline-block; }
+
+/* ===========================  MODAL & TOASTS  ========================= */
+.modal-backdrop {
+  position: fixed; inset: 0; z-index: 200; background: rgba(27,26,23,.45);
+  display: grid; place-items: end center; padding: 0;
+  animation: fade .2s ease both;
+}
+@media (min-width: 700px) { .modal-backdrop { place-items: center; padding: 24px; } }
+.modal {
+  background: var(--paper); width: 100%; max-width: 560px;
+  border-radius: var(--r-xl) var(--r-xl) 0 0; padding: 24px;
+  box-shadow: var(--shadow-lg); animation: slideup .32s var(--spring) both;
+  max-height: 92dvh; overflow: auto;
+}
+@media (min-width: 700px) { .modal { border-radius: var(--r-xl); animation: popin .3s var(--spring) both; } }
+.modal__title { font-family: var(--font-display); font-weight: 700; font-size: 22px; margin-bottom: 4px; }
+.modal__close { position: absolute; }
+
+.toasts { position: fixed; left: 0; right: 0; bottom: calc(var(--nav-h) + 16px); z-index: 300; display: grid; gap: 8px; justify-items: center; pointer-events: none; padding: 0 16px; }
+@media (min-width: 900px) { .toasts { bottom: 24px; left: var(--rail-w); } }
+.toast {
+  pointer-events: auto; background: var(--ink); color: #fff; padding: 12px 18px;
+  border-radius: var(--r-pill); font-weight: 600; font-size: 14px; box-shadow: var(--shadow-lg);
+  display: flex; align-items: center; gap: 9px; animation: popin .3s var(--spring) both;
+  max-width: 92vw;
+}
+.toast.err { background: var(--coral); }
+.toast.ok { background: #1f9d57; }
+.toast svg { width: 18px; height: 18px; }
+
+/* ===========================  EMPTY / LOADING  ======================== */
+.empty {
+  text-align: center; padding: 30px 16px; color: var(--muted);
+  display: grid; gap: 12px; justify-items: center;
+}
+.empty .mascot-wrap { width: 110px; }
+.empty h3 { font-family: var(--font-display); font-weight: 600; color: var(--ink); font-size: 18px; }
+
+.shimmer { position: relative; overflow: hidden; background: var(--cream); border-radius: var(--r-md); }
+.shimmer::after { content: ""; position: absolute; inset: 0; transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, #ffffffcc, transparent); animation: shimmer 1.3s infinite; }
+.skel-line { height: 13px; border-radius: 99px; background: var(--line); margin: 9px 0; }
+.skel-line.w-60 { width: 60%; } .skel-line.w-80 { width: 80%; } .skel-line.w-40 { width: 40%; }
+
+.typing { display: inline-flex; gap: 4px; align-items: center; }
+.typing i { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); animation: bounce 1s infinite; }
+.typing i:nth-child(2){ animation-delay: .15s } .typing i:nth-child(3){ animation-delay: .3s }
+
+/* caret while streaming */
+.stream-caret::after { content: "▍"; color: var(--accent); animation: blink 1s steps(2) infinite; margin-left: 1px; }
+
+/* ===========================  MASCOT  ================================= */
+.mascot-wrap svg { width: 100%; height: auto; }
+.float { animation: bob 3.2s var(--ease) infinite; }
+.float-2 { animation: bob 3.8s var(--ease) infinite; animation-delay: .4s; }
+
+/* ===========================  ANIMATIONS  ============================= */
+@keyframes popin { from { opacity: 0; transform: translateY(10px) scale(.98); } to { opacity: 1; transform: none; } }
+@keyframes slideup { from { transform: translateY(100%); } to { transform: none; } }
+@keyframes fade { from { opacity: 0 } to { opacity: 1 } }
+@keyframes shimmer { 100% { transform: translateX(100%); } }
+@keyframes bounce { 0%,100%{ transform: translateY(0) } 50%{ transform: translateY(-6px) } }
+@keyframes blink { 50% { opacity: 0 } }
+
+/* staggered reveal utility — add .reveal to children of a container */
+.reveal { animation: popin .5s var(--spring) both; }
+.reveal:nth-child(1){animation-delay:.02s}.reveal:nth-child(2){animation-delay:.07s}
+.reveal:nth-child(3){animation-delay:.12s}.reveal:nth-child(4){animation-delay:.17s}
+.reveal:nth-child(5){animation-delay:.22s}.reveal:nth-child(6){animation-delay:.27s}
+.reveal:nth-child(7){animation-delay:.32s}.reveal:nth-child(8){animation-delay:.37s}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+}
+
+/* page intro */
+.page { animation: popin .35s var(--ease) both; }
+.page > * + * { margin-top: 18px; }
+
+/* little helpers */
+.muted { color: var(--muted); }
+.center { text-align: center; }
+.nowrap { white-space: nowrap; }
+.divider { height: 1px; background: var(--line); border: 0; margin: 4px 0; }
+.pointer { cursor: pointer; }
+.gap-sm { gap: 8px; }
+
+</style>
+<link rel="manifest" href="./manifest.webmanifest" />
+  </head>
+<body>
+  <!-- Boot splash, removed by app.js once mounted -->
+  <div id="boot" class="boot">
+    <div class="boot__blob"></div>
+    <div class="boot__word">mochi</div>
+  </div>
+
+  <!-- App is rendered by js/app.js into #app -->
+  <div id="app" aria-live="polite"></div>
+
+  <!-- Live region for toasts -->
+  <div id="toasts" class="toasts" aria-live="assertive" aria-atomic="true"></div>
+
+  <!-- Modal host -->
+  <div id="modal-root"></div>
+
+  <noscript>
+    <div style="padding:2rem;font-family:sans-serif">mochi needs JavaScript enabled to run.</div>
+  </noscript>
+
+  <script>
+/* ===== js/state.js ===== */
+/* ============================================================================
+   state.js — tiny reactive store backed by localStorage
+   ----------------------------------------------------------------------------
+   Everything the app remembers lives here: your brand voice, product catalog,
+   saved work ("library"), and AI settings. Nothing leaves your browser.
+   EDIT ME: change the seed catalog / brand defaults below to match your business.
+   ========================================================================== */
+
+const KEY = "mochi.v1";
+
+const defaults = {
+  // —— Your brand voice. The AI uses this on every generation so copy sounds
+  //    like YOU, not generic AI. Fully editable in Settings.
+  brand: {
+    name: "Your Brand",
+    oneLiner: "We make everyday things people love.",
+    audience: "Busy, design-minded shoppers aged 25–40.",
+    voice: ["warm", "witty", "confident"],     // tone words
+    avoidWords: "synergy, unlock, game-changer, revolutionary, leverage",
+    notes: "Short sentences. A wink of humour. Never pushy. UK spelling.",
+  },
+
+  settings: {
+    provider: "anthropic",                      // "anthropic" | "openai"
+    apiKey: "",                                 // YOUR key, stored locally only
+    model: "claude-sonnet-4-20250514",          // editable — see README for current names
+    baseUrl: "https://api.openai.com/v1",       // used only for the openai-compatible provider
+    creativity: 0.8,                            // 0–1 → temperature
+    onboarded: false,
+  },
+
+  // —— Sample catalog so the app is fully explorable before you add real data.
+  catalog: [
+    { id: "p1", emoji: "🧴", name: "Glow Serum",        category: "Skincare",  price: 38, margin: 72, season: "All-year", trend: 18,  units: 1240, rating: 4.8, stock: "High" },
+    { id: "p2", emoji: "🕯️", name: "Calm Candle",       category: "Home",      price: 24, margin: 64, season: "Autumn",   trend: 41,  units: 880,  rating: 4.7, stock: "Low"  },
+    { id: "p3", emoji: "👟", name: "Cloud Runners",     category: "Footwear",  price: 95, margin: 48, season: "Spring",   trend: 9,   units: 540,  rating: 4.6, stock: "Mid"  },
+    { id: "p4", emoji: "🧦", name: "Cosy Socks 3-Pack", category: "Apparel",   price: 16, margin: 70, season: "Winter",   trend: 55,  units: 2100, rating: 4.9, stock: "High" },
+    { id: "p5", emoji: "☕", name: "Morning Blend",      category: "Grocery",   price: 14, margin: 58, season: "All-year", trend: 6,   units: 3300, rating: 4.5, stock: "High" },
+    { id: "p6", emoji: "🎒", name: "City Daypack",       category: "Bags",      price: 78, margin: 52, season: "All-year", trend: 23,  units: 410,  rating: 4.7, stock: "Mid"  },
+    { id: "p7", emoji: "🧊", name: "Chill Bottle",       category: "Home",      price: 29, margin: 67, season: "Summer",   trend: 38,  units: 1500, rating: 4.6, stock: "High" },
+    { id: "p8", emoji: "🌿", name: "Sleep Tincture",     category: "Wellness",  price: 32, margin: 75, season: "All-year", trend: 47,  units: 690,  rating: 4.8, stock: "Mid"  },
+    { id: "p9", emoji: "🧶", name: "Chunky Throw",       category: "Home",      price: 64, margin: 60, season: "Winter",   trend: 33,  units: 320,  rating: 4.9, stock: "Low"  },
+    { id: "p10",emoji: "💄", name: "Tinted Balm",        category: "Beauty",    price: 19, margin: 78, season: "All-year", trend: 27,  units: 1850, rating: 4.7, stock: "High" },
+  ],
+
+  library: [],   // saved generations
+};
+
+let state = load();
+const subs = new Map();   // key -> Set<cb>
+
+function load() {
+  try {
+    const raw = localStorage.getItem(KEY);
+    if (!raw) return structuredClone(defaults);
+    const parsed = JSON.parse(raw);
+    // shallow-merge so new default fields appear after an update
+    return {
+      brand: { ...defaults.brand, ...(parsed.brand || {}) },
+      settings: { ...defaults.settings, ...(parsed.settings || {}) },
+      catalog: parsed.catalog || structuredClone(defaults.catalog),
+      library: parsed.library || [],
+    };
+  } catch {
+    return structuredClone(defaults);
+  }
+}
+
+function persist() {
+  try { localStorage.setItem(KEY, JSON.stringify(state)); }
+  catch (e) { console.warn("Could not save state", e); }
+}
+
+function emit(key) {
+  (subs.get(key) || []).forEach((cb) => cb(state[key]));
+  (subs.get("*") || []).forEach((cb) => cb(state));
+}
+
+const Store = {
+  get: (key) => state[key],
+  all: () => state,
+
+  set(key, value) { state[key] = value; persist(); emit(key); },
+
+  // merge a patch into an object slice (brand / settings)
+  patch(key, partial) { state[key] = { ...state[key], ...partial }; persist(); emit(key); },
+
+  subscribe(key, cb) {
+    if (!subs.has(key)) subs.set(key, new Set());
+    subs.get(key).add(cb);
+    return () => subs.get(key).delete(cb);
+  },
+
+  // —— catalog helpers ——
+  addProduct(p) { state.catalog = [{ id: "p" + Date.now(), ...p }, ...state.catalog]; persist(); emit("catalog"); },
+  updateProduct(id, patch) { state.catalog = state.catalog.map((p) => (p.id === id ? { ...p, ...patch } : p)); persist(); emit("catalog"); },
+  removeProduct(id) { state.catalog = state.catalog.filter((p) => p.id !== id); persist(); emit("catalog"); },
+
+  // —— library helpers ——
+  saveWork(item) {
+    const rec = { id: "w" + Date.now(), at: Date.now(), ...item };
+    state.library = [rec, ...state.library].slice(0, 200);
+    persist(); emit("library");
+    return rec;
+  },
+  removeWork(id) { state.library = state.library.filter((w) => w.id !== id); persist(); emit("library"); },
+
+  // —— data portability ——
+  exportJSON() { return JSON.stringify(state, null, 2); },
+  importJSON(str) {
+    const data = JSON.parse(str);
+    state = {
+      brand: { ...defaults.brand, ...(data.brand || {}) },
+      settings: { ...defaults.settings, ...(data.settings || {}) },
+      catalog: data.catalog || state.catalog,
+      library: data.library || state.library,
+    };
+    persist(); emit("*"); emit("brand"); emit("settings"); emit("catalog"); emit("library");
+  },
+  reset() { state = structuredClone(defaults); persist(); emit("*"); },
+};
+
+
+
+/* ===== js/ai.js ===== */
+/* ============================================================================
+   ai.js — the brain
+   ----------------------------------------------------------------------------
+   Talks to a real LLM using YOUR key (kept only in your browser). Supports:
+     • Anthropic  (Claude)         — default
+     • OpenAI-compatible endpoints — OpenAI, OpenRouter, Together, local proxies…
+   Streams tokens so text appears live. Nothing is sent to any mochi server,
+   because there isn't one — this is a static app.
+   ========================================================================== */
+
+
+const ANTHROPIC_URL = "https://api.anthropic.com/v1/messages";
+
+function hasKey() {
+  return !!(Store.get("settings").apiKey || "").trim();
+}
+
+function modelLabel() {
+  const s = Store.get("settings");
+  return s.provider === "anthropic" ? `Claude · ${s.model}` : `${s.model}`;
+}
+
+/* Brand voice → a compact instruction block injected into every system prompt.
+   This is what keeps outputs on-brand and human instead of generic. */
+function brandContext() {
+  const b = Store.get("brand");
+  const tone = (b.voice || []).join(", ");
+  return [
+    `BRAND: ${b.name}. ${b.oneLiner}`,
+    `AUDIENCE: ${b.audience}`,
+    tone && `TONE OF VOICE: ${tone}.`,
+    b.notes && `STYLE NOTES: ${b.notes}`,
+    b.avoidWords && `NEVER USE these words/clichés: ${b.avoidWords}.`,
+  ].filter(Boolean).join("\n");
+}
+
+/* The shared philosophy prepended to every creative tool. */
+const CO_PILOT_RULES = `You are mochi — a sharp, friendly creative co-pilot for a marketing team.
+Your job is to AMPLIFY the human's creativity, never replace it. So:
+- Offer distinct directions/options, not one "final" answer. Make them genuinely different.
+- Sound like the brand below, like a clever human wrote it — specific, fresh, never generic AI filler.
+- Be robust to typos, shorthand and messy natural-language briefs; infer intent confidently and proceed.
+- Keep the human in control: end longer outputs with 1–2 short "push-your-thinking" questions or unexpected angles they could explore.
+- No corporate cliché, no purple prose, no emoji unless the brand voice calls for it.`;
+
+function temp() {
+  const c = Number(Store.get("settings").creativity);
+  return isNaN(c) ? 0.8 : Math.max(0, Math.min(1, c));
+}
+
+/* -------------------------------------------------------------------------
+   generate() — core call. Returns the full text; streams via onToken(chunk).
+   opts: { system, user, history=[], maxTokens=1600, temperature, onToken }
+   history: array of {role:'user'|'assistant', text}
+   ------------------------------------------------------------------------- */
+async function generate(opts) {
+  const s = Store.get("settings");
+  const key = (s.apiKey || "").trim();
+  if (!key) throw new Error("NO_KEY");
+
+  const temperature = opts.temperature ?? temp();
+  const maxTokens = opts.maxTokens ?? 1600;
+  const history = opts.history || [];
+
+  if (s.provider === "anthropic") {
+    return callAnthropic({ key, model: s.model, system: opts.system, user: opts.user, history, temperature, maxTokens, onToken: opts.onToken });
+  }
+  return callOpenAI({ key, baseUrl: s.baseUrl, model: s.model, system: opts.system, user: opts.user, history, temperature, maxTokens, onToken: opts.onToken });
+}
+
+/* ---------------------------- Anthropic ---------------------------------- */
+async function callAnthropic({ key, model, system, user, history, temperature, maxTokens, onToken }) {
+  const messages = [
+    ...history.map((m) => ({ role: m.role, content: m.text })),
+    { role: "user", content: user },
+  ];
+  const res = await fetch(ANTHROPIC_URL, {
+    method: "POST",
+    headers: {
+      "content-type": "application/json",
+      "x-api-key": key,
+      "anthropic-version": "2023-06-01",
+      "anthropic-dangerous-direct-browser-access": "true",
+    },
+    body: JSON.stringify({ model, max_tokens: maxTokens, system, temperature, stream: true, messages }),
+  });
+  if (!res.ok) throw await errorFrom(res);
+
+  return readSSE(res, (json) => {
+    if (json.type === "content_block_delta" && json.delta?.type === "text_delta") return json.delta.text;
+    return "";
+  }, onToken);
+}
+
+/* ------------------------ OpenAI-compatible ------------------------------ */
+async function callOpenAI({ key, baseUrl, model, system, user, history, temperature, maxTokens, onToken }) {
+  const url = baseUrl.replace(/\/+$/, "") + "/chat/completions";
+  const messages = [
+    { role: "system", content: system },
+    ...history.map((m) => ({ role: m.role, content: m.text })),
+    { role: "user", content: user },
+  ];
+  const res = await fetch(url, {
+    method: "POST",
+    headers: { "content-type": "application/json", authorization: `Bearer ${key}` },
+    body: JSON.stringify({ model, temperature, max_tokens: maxTokens, stream: true, messages }),
+  });
+  if (!res.ok) throw await errorFrom(res);
+
+  return readSSE(res, (json) => json.choices?.[0]?.delta?.content || "", onToken);
+}
+
+/* ------------------------ shared SSE reader ------------------------------ */
+async function readSSE(res, pick, onToken) {
+  const reader = res.body.getReader();
+  const decoder = new TextDecoder();
+  let buffer = "";
+  let full = "";
+
+  while (true) {
+    const { value, done } = await reader.read();
+    if (done) break;
+    buffer += decoder.decode(value, { stream: true });
+    const lines = buffer.split("\n");
+    buffer = lines.pop();                 // keep last partial line
+    for (const line of lines) {
+      const t = line.trim();
+      if (!t.startsWith("data:")) continue;
+      const payload = t.slice(5).trim();
+      if (payload === "[DONE]") continue;
+      try {
+        const json = JSON.parse(payload);
+        const piece = pick(json) || "";
+        if (piece) { full += piece; onToken && onToken(piece); }
+      } catch { /* ignore keep-alives / partial frames */ }
+    }
+  }
+  return full;
+}
+
+async function errorFrom(res) {
+  let detail = "";
+  try { const j = await res.json(); detail = j.error?.message || j.message || JSON.stringify(j); }
+  catch { detail = await res.text().catch(() => ""); }
+  const e = new Error(detail || `Request failed (${res.status})`);
+  e.status = res.status;
+  return e;
+}
+
+/* Quick health check used by the Settings "Test connection" button. */
+async function testConnection() {
+  const out = await generate({
+    system: "You are a connection test. Reply with exactly: ok",
+    user: "ping",
+    maxTokens: 8,
+    temperature: 0,
+  });
+  return out.toLowerCase().includes("ok");
+}
+
+/* Friendly error text for the UI. */
+function explainError(err) {
+  if (err.message === "NO_KEY") return "Add your API key in Settings to start generating.";
+  if (err.status === 401) return "That API key was rejected. Double-check it in Settings.";
+  if (err.status === 404) return "Model not found. Pick a valid model name in Settings.";
+  if (err.status === 429) return "Rate limit / quota reached on your account. Try again shortly.";
+  if (/Failed to fetch|NetworkError/i.test(err.message)) return "Network/CORS issue reaching the API. Check your connection and key.";
+  return err.message || "Something went wrong.";
+}
+
+
+/* ===== js/ui.js ===== */
+/* ============================================================================
+   ui.js — shared building blocks (no framework, just small helpers)
+   ========================================================================== */
+
+/* ---- h(): hyperscript-style element builder --------------------------- */
+function h(tag, props = {}, children = []) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(props || {})) {
+    if (v == null || v === false) continue;
+    if (k === "class") el.className = v;
+    else if (k === "html") el.innerHTML = v;
+    else if (k === "text") el.textContent = v;
+    else if (k === "style" && typeof v === "object") Object.assign(el.style, v);
+    else if (k.startsWith("on") && typeof v === "function") el.addEventListener(k.slice(2).toLowerCase(), v);
+    else if (k === "dataset") Object.assign(el.dataset, v);
+    else if (k in el && k !== "list") { try { el[k] = v; } catch { el.setAttribute(k, v); } }
+    else el.setAttribute(k, v);
+  }
+  const kids = Array.isArray(children) ? children : [children];
+  for (const c of kids.flat()) {
+    if (c == null || c === false) continue;
+    el.append(c.nodeType ? c : document.createTextNode(String(c)));
+  }
+  return el;
+}
+
+const clear = (node) => { while (node.firstChild) node.removeChild(node.firstChild); return node; };
+
+/* ---- icon(): Lucide-style 24px stroke icons --------------------------- */
+const ICONS = {
+  home:    'M3 10.5 12 3l9 7.5M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5',
+  write:   'M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z',
+  spark:   'M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18',
+  layers:  'm12 3 9 5-9 5-9-5 9-5ZM3 13l9 5 9-5M3 18l9 5 9-5',
+  chart:   'M3 3v18h18M8 16v-5M13 16V8M18 16v-9',
+  box:     'm21 8-9-5-9 5 9 5 9-5ZM3 8v8l9 5 9-5V8M12 13v8',
+  user:    'M20 21a8 8 0 1 0-16 0M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z',
+  search:  'M21 21l-4.3-4.3M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z',
+  bell:    'M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0',
+  plus:    'M12 5v14M5 12h14',
+  arrow:   'M5 12h14M13 6l6 6-6 6',
+  back:    'M19 12H5M11 18l-6-6 6-6',
+  copy:    'M9 9h10v10H9zM5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1',
+  check:   'M20 6 9 17l-5-5',
+  refresh: 'M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.7L3 16M3 21v-5h5',
+  save:    'M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2ZM7 3v5h8M7 21v-7h10v7',
+  trash:   'M3 6h18M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M19 6v14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6',
+  wand:    'm15 4 1 2 2 1-2 1-1 2-1-2-2-1 2-1ZM4 20l9-9M14 7l3 3',
+  close:   'M18 6 6 18M6 6l12 12',
+  edit:    'M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z',
+  shorten: 'M21 6H3M15 12H3M9 18H3',
+  punchy:  'M13 2 3 14h7l-1 8 10-12h-7l1-8Z',
+  expand:  'M3 6h18M3 12h18M3 18h18',
+  download:'M12 3v12M7 10l5 5 5-5M5 21h14',
+  key:     'M15 7a4 4 0 1 1-4 4M11 11 3 19v2h2l1-1h2v-2h2l1.5-1.5',
+  send:    'M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z',
+  star:    'm12 2 3 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.9 21l1.2-6.8-5-4.9 6.9-1L12 2Z',
+  target:  'M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20ZM12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12ZM12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z',
+  calendar:'M8 2v4M16 2v4M3 9h18M5 5h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z',
+  mail:    'M4 4h16a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1ZM3 6l9 7 9-7',
+  tag:     'M20.6 13.4 12 22l-9-9V4a1 1 0 0 1 1-1h9l8.6 8.6a1.4 1.4 0 0 1 0 1.8ZM7.5 7.5h.01',
+  gift:    'M20 12v9H4v-9M2 7h20v5H2zM12 22V7M12 7S10.5 3 8 3a2 2 0 0 0 0 5M12 7s1.5-4 4-4a2 2 0 0 1 0 5',
+  bulb:    'M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.3 1 2.5h6c0-1.2.3-1.8 1-2.5A6 6 0 0 0 12 3Z',
+  upload:  'M12 15V3M7 8l5-5 5 5M5 21h14',
+  sliders: 'M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6',
+  settings:'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1V21a2 2 0 0 1-4 0v-.1A1.6 1.6 0 0 0 6.7 19.4a1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0-1.1-2.7H1a2 2 0 0 1 0-4h.1A1.6 1.6 0 0 0 4.6 6.7a1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3H9a1.6 1.6 0 0 0 1-1.5V1a2 2 0 0 1 4 0v.1a1.6 1.6 0 0 0 2.7 1.1 1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8V9a1.6 1.6 0 0 0 1.5 1H23a2 2 0 0 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1Z',
+};
+
+function icon(name, props = {}) {
+  const path = ICONS[name] || ICONS.spark;
+  const ns = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(ns, "svg");
+  svg.setAttribute("viewBox", "0 0 24 24");
+  svg.setAttribute("fill", "none");
+  svg.setAttribute("stroke", "currentColor");
+  svg.setAttribute("stroke-width", props.weight || "2.1");
+  svg.setAttribute("stroke-linecap", "round");
+  svg.setAttribute("stroke-linejoin", "round");
+  if (props.class) svg.setAttribute("class", props.class);
+  for (const d of path.split(" M").map((s, i) => (i ? "M" + s : s))) {
+    const p = document.createElementNS(ns, "path");
+    p.setAttribute("d", d);
+    svg.appendChild(p);
+  }
+  return svg;
+}
+
+/* ---- toasts ----------------------------------------------------------- */
+function toast(message, kind = "") {
+  const host = document.getElementById("toasts");
+  const ic = kind === "err" ? "close" : kind === "ok" ? "check" : "spark";
+  const t = h("div", { class: `toast ${kind}` }, [icon(ic), h("span", { text: message })]);
+  host.appendChild(t);
+  setTimeout(() => { t.style.transition = "opacity .3s, transform .3s"; t.style.opacity = "0"; t.style.transform = "translateY(8px)"; setTimeout(() => t.remove(), 320); }, 2600);
+}
+
+/* ---- modal ------------------------------------------------------------ */
+function openModal({ title, body, onClose }) {
+  const root = document.getElementById("modal-root");
+  const close = () => { backdrop.style.opacity = "0"; setTimeout(() => { clear(root); onClose && onClose(); }, 200); };
+  const closeBtn = h("button", { class: "iconbtn", onclick: close, "aria-label": "Close" }, icon("close"));
+  const head = h("div", { class: "between", style: { marginBottom: "14px" } }, [
+    h("div", { class: "modal__title", text: title }), closeBtn,
+  ]);
+  const modal = h("div", { class: "modal" }, [head, body]);
+  const backdrop = h("div", { class: "modal-backdrop", onclick: (e) => { if (e.target === backdrop) close(); } }, modal);
+  clear(root).appendChild(backdrop);
+  return { close };
+}
+
+/* ---- clipboard / download -------------------------------------------- */
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); toast("Copied to clipboard", "ok"); }
+  catch {
+    const ta = h("textarea", { value: text, style: { position: "fixed", opacity: "0" } });
+    document.body.append(ta); ta.select(); document.execCommand("copy"); ta.remove();
+    toast("Copied", "ok");
+  }
+}
+function downloadFile(filename, text, type = "text/plain") {
+  const blob = new Blob([text], { type });
+  const url = URL.createObjectURL(blob);
+  const a = h("a", { href: url, download: filename });
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+/* ---- markdown → HTML (small, safe-ish for our trusted outputs) -------- */
+function md(text) {
+  let t = String(text)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  // code spans
+  t = t.replace(/`([^`]+)`/g, "<code>$1</code>");
+  // bold / italic
+  t = t.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+  t = t.replace(/(^|[^*])\*([^*]+)\*/g, "$1<em>$2</em>");
+  // headings
+  t = t.replace(/^###\s?(.+)$/gm, "<h3>$1</h3>");
+  t = t.replace(/^##\s?(.+)$/gm, "<h3>$1</h3>");
+  // split into blocks, build lists/paragraphs
+  const blocks = t.split(/\n{2,}/).map((b) => {
+    const lines = b.split("\n");
+    if (lines.every((l) => /^\s*[-*•]\s+/.test(l))) {
+      return "<ul>" + lines.map((l) => "<li>" + l.replace(/^\s*[-*•]\s+/, "") + "</li>").join("") + "</ul>";
+    }
+    if (lines.every((l) => /^\s*\d+[.)]\s+/.test(l))) {
+      return "<ol>" + lines.map((l) => "<li>" + l.replace(/^\s*\d+[.)]\s+/, "") + "</li>").join("") + "</ol>";
+    }
+    if (/^<h3>/.test(b)) return b;
+    return "<p>" + b.replace(/\n/g, "<br>") + "</p>";
+  });
+  return blocks.join("");
+}
+function stripMd(text) {
+  return String(text).replace(/[#*`>]/g, "").replace(/\n{3,}/g, "\n\n").trim();
+}
+
+/* ---- mascot ----------------------------------------------------------- */
+/* Friendly "mochi" blob characters inspired by the moimoi reference.
+   variant: 'green'|'pink'|'sky'|'butter'|'coral' ; mood changes the face. */
+function mascot(variant = "pink", mood = "happy", cls = "") {
+  const colors = {
+    green:  ["#BFD08A", "#9DB85F"],
+    pink:   ["#FF8FC8", "#FF5FB0"],
+    sky:    ["#A9C9F0", "#7FB0E8"],
+    butter: ["#F7D85B", "#F0C835"],
+    coral:  ["#FF8F84", "#FF6B5E"],
+    grape:  ["#C7B3F0", "#A98FE0"],
+  };
+  const [c1, c2] = colors[variant] || colors.pink;
+  const faces = {
+    happy:  '<path d="M40 56c0-7 5-12 11-12s11 5 11 12" stroke="#1B1A17" stroke-width="4.5" fill="none" stroke-linecap="round"/><circle cx="38" cy="44" r="4.4" fill="#1B1A17"/><circle cx="64" cy="44" r="4.4" fill="#1B1A17"/>',
+    wink:   '<path d="M40 54c3-4 8-4 11 0" stroke="#1B1A17" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M33 44c3-2 7-2 10 0" stroke="#1B1A17" stroke-width="4.5" fill="none" stroke-linecap="round"/><circle cx="64" cy="44" r="4.4" fill="#1B1A17"/>',
+    wow:    '<ellipse cx="51" cy="56" rx="6" ry="8" fill="#1B1A17"/><circle cx="38" cy="44" r="4.8" fill="#1B1A17"/><circle cx="64" cy="44" r="4.8" fill="#1B1A17"/>',
+    cool:   '<path d="M40 56c4 3 8 3 12 0" stroke="#1B1A17" stroke-width="4.5" fill="none" stroke-linecap="round"/><rect x="30" y="40" width="16" height="9" rx="4" fill="#1B1A17"/><rect x="55" y="40" width="16" height="9" rx="4" fill="#1B1A17"/>',
+  };
+  const blob = `46% 54% 58% 42% / 52% 44% 56% 48%`;
+  return h("div", { class: `mascot-wrap ${cls}`, html: `
+    <svg viewBox="0 0 102 102" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs><radialGradient id="g_${variant}" cx="35%" cy="30%" r="75%">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity=".55"/>
+        <stop offset="45%" stop-color="${c1}"/><stop offset="100%" stop-color="${c2}"/>
+      </radialGradient></defs>
+      <g style="transform-origin:center"><path d="M51 6c20 0 39 13 39 39 0 24-17 51-39 51S12 69 12 45 31 6 51 6Z" fill="url(#g_${variant})"/>${faces[mood] || faces.happy}</g>
+    </svg>` });
+}
+
+/* small inline svg blobs for hero backgrounds */
+function heroBlobs() {
+  return h("div", { class: "hero__blobs", html: `
+    <svg viewBox="0 0 400 220" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+      <circle cx="330" cy="40" r="70" fill="#ffffff" opacity=".25"/>
+      <circle cx="370" cy="180" r="55" fill="#FF8FC8" opacity=".35"/>
+      <path d="M20 150 q40 -60 90 -20 t90 10" stroke="#1B1A17" stroke-width="3" fill="none" opacity=".15"/>
+    </svg>` });
+}
+
+/* loading skeleton block */
+function skeleton(lines = 3) {
+  const box = h("div", { class: "shimmer", style: { padding: "16px" } });
+  const widths = ["w-80", "", "w-60", "w-40"];
+  for (let i = 0; i < lines; i++) box.append(h("div", { class: `skel-line ${widths[i % widths.length]}` }));
+  return box;
+}
+
+/* a "mochi is thinking" inline indicator */
+function thinking(label = "mochi is thinking") {
+  return h("div", { class: "row", style: { gap: "10px", color: "var(--muted)", fontWeight: "600", fontSize: "13.5px" } }, [
+    h("span", { class: "typing", html: "<i></i><i></i><i></i>" }),
+    h("span", { text: label }),
+  ]);
+}
+
+
+/* ===== js/components.js ===== */
+/* ============================================================================
+   resultCard.js — the editable, streaming AI output card used everywhere
+   ----------------------------------------------------------------------------
+   Renders a card that:
+     • streams tokens live,
+     • is click-to-edit (contenteditable),
+     • has copy / save-to-library / regenerate,
+     • offers one-tap "refine" tweaks (shorter, punchier, more playful…)
+       which re-prompt the model using the current text as context.
+   ========================================================================== */
+
+
+const DEFAULT_TWEAKS = [
+  { label: "Shorter", icon: "shorten", instr: "Make it noticeably shorter and tighter. Keep the best idea." },
+  { label: "Punchier", icon: "punchy", instr: "Make it punchier and more energetic. Stronger verbs, more rhythm." },
+  { label: "More playful", icon: "spark", instr: "Make it more playful and fun, while staying on-brand." },
+  { label: "More premium", icon: "star", instr: "Make the tone more premium and refined." },
+  { label: "Add a hook", icon: "wand", instr: "Open with a stronger scroll-stopping hook." },
+  { label: "Alt version", icon: "refresh", instr: "Give one fresh alternative that takes a different angle." },
+];
+
+/* opts:
+   { label, system, user, kind, meta, tweaks?, onSaved? }
+   Returns { node } and immediately begins streaming. */
+function resultCard(opts) {
+  const { label = "Result", system, user, kind = "copy", meta = {} } = opts;
+  const tweaks = opts.tweaks || DEFAULT_TWEAKS;
+
+  let rawText = "";
+  let busy = true;
+
+  const body = h("div", { class: "result__body", contenteditable: "false" });
+  const status = h("div", {}, thinking());
+  body.append(status);
+
+  const editBtn = miniBtn("edit", "Edit", () => toggleEdit());
+  const copyBtn = miniBtn("copy", "Copy", () => copyText(getText()));
+  const saveBtn = miniBtn("save", "Save", () => doSave());
+  const regenBtn = miniBtn("refresh", "Regenerate", () => run());
+
+  const tools = h("div", { class: "result__tools" }, [editBtn, copyBtn, saveBtn, regenBtn]);
+  const head = h("div", { class: "result__head" }, [
+    h("div", { class: "result__label" }, [icon(kind === "ideas" ? "bulb" : kind === "campaign" ? "target" : "write"), h("span", { text: label })]),
+    tools,
+  ]);
+
+  const tweakBar = h("div", { class: "tweaks" });
+  tweaks.forEach((tw) => tweakBar.append(
+    h("button", { class: "tweak", onclick: () => refine(tw) }, [tw.label])
+  ));
+  tweakBar.style.display = "none";
+
+  const card = h("div", { class: "result" }, [head, body, tweakBar]);
+
+  function getText() { return body.isContentEditable ? body.innerText.trim() : rawText.trim(); }
+
+  function toggleEdit() {
+    const on = body.getAttribute("contenteditable") !== "true";
+    body.setAttribute("contenteditable", on ? "true" : "false");
+    editBtn.classList.toggle("is-on", on);
+    if (on) { body.focus(); toast("Editing — click away when done"); }
+    else { rawText = body.innerText; }
+  }
+
+  function setBusy(b) {
+    busy = b;
+    [copyBtn, saveBtn, regenBtn, editBtn].forEach((x) => x.style.opacity = b ? ".4" : "1");
+    tweakBar.style.display = b || !rawText ? "none" : "flex";
+  }
+
+  async function stream(sys, usr) {
+    setBusy(true);
+    rawText = "";
+    body.setAttribute("contenteditable", "false");
+    body.innerHTML = "";
+    body.append(status);
+    body.classList.add("stream-caret");
+    try {
+      await generate({
+        system: sys, user: usr,
+        onToken: (chunk) => {
+          if (status.parentNode) status.remove();
+          rawText += chunk;
+          body.innerHTML = md(rawText);
+        },
+      });
+      body.classList.remove("stream-caret");
+      body.innerHTML = md(rawText);
+      setBusy(false);
+    } catch (err) {
+      body.classList.remove("stream-caret");
+      body.innerHTML = "";
+      body.append(h("div", { class: "tiny", style: { color: "var(--coral)" }, text: explainError(err) }));
+      setBusy(false);
+      throw err;
+    }
+  }
+
+  function run() { stream(system, user).catch(() => {}); }
+
+  function refine(tw) {
+    if (busy) return;
+    const current = getText();
+    const sys = `${CO_PILOT_RULES}\n\n${brandContext()}`;
+    const usr = `Here is a draft:\n\n"""${current}"""\n\nRevise it: ${tw.instr}\nReturn only the revised version, same format.`;
+    stream(sys, usr).catch(() => {});
+  }
+
+  function doSave() {
+    const text = getText();
+    if (!text) return;
+    Store.saveWork({ kind, label, meta, text });
+    toast("Saved to Library", "ok");
+    opts.onSaved && opts.onSaved();
+  }
+
+  // commit edits when focus leaves
+  body.addEventListener("blur", () => { if (body.isContentEditable) rawText = body.innerText; });
+
+  run();
+  return { node: card, regenerate: run, getText };
+}
+
+function miniBtn(ic, title, onclick) {
+  return h("button", { class: "minibtn", title, "aria-label": title, onclick }, icon(ic));
+}
+
+
+/* ===== js/views/home.js ===== */
+/* ============================================================================
+   views/home.js — landing screen
+   ========================================================================== */
+
+function HomeView({ navigate }) {
+  const brand = Store.get("brand");
+  const page = h("div", { class: "page" });
+
+  /* —— Hero —— */
+  const hero = h("div", { class: "hero reveal" }, [
+    heroBlobs(),
+    h("div", { class: "eyebrow", style: { position: "relative", marginBottom: "10px" }, text: "Your creative co-pilot" }),
+    h("h1", { class: "display", style: { fontSize: "clamp(30px,7.5vw,44px)", position: "relative" },
+      html: `Discover,<br>Create, <span class="italic-accent">Enjoy</span>.` }),
+    h("p", { style: { position: "relative", marginTop: "10px", maxWidth: "30ch", fontWeight: "600" },
+      text: "Brief me like a teammate. I’ll draft, brainstorm and pull the data — you stay the creative." }),
+  ]);
+
+  /* —— Command bar (natural language → routed intent) —— */
+  const input = h("input", {
+    type: "text",
+    placeholder: "Tell me what you need… e.g. “3 punchy IG captions for the candle”",
+    "aria-label": "Ask mochi",
+    onkeydown: (e) => { if (e.key === "Enter") go(); },
+  });
+  const goBtn = h("button", { class: "btn btn--accent", onclick: () => go() }, [icon("send"), "Go"]);
+  const command = h("div", { class: "command reveal", style: { marginTop: "18px" } }, [icon("spark", { class: "" }), input, goBtn]);
+
+  function go() {
+    const q = input.value.trim();
+    if (!q) { input.focus(); return; }
+    if (!hasKey()) { toast("Add your API key in Profile → Settings first", "err"); navigate("profile"); return; }
+    const dest = routeIntent(q);
+    navigate(dest.view, { prefill: q, autorun: dest.autorun });
+  }
+
+  /* —— Quick start tiles —— */
+  const tiles = [
+    { t: "Write copy", d: "Ads, emails, pages, social", ic: "write", tint: "tint-butter", view: "write" },
+    { t: "Brainstorm", d: "Angles, hooks, narratives", ic: "bulb", tint: "tint-pink", view: "ideate" },
+    { t: "Plan a campaign", d: "End-to-end in minutes", ic: "target", tint: "tint-sky", view: "campaign" },
+    { t: "What to feature", d: "Smart SKU picks", ic: "tag", tint: "tint-sage", view: "products" },
+  ];
+  const tileGrid = h("div", { class: "grid-2 collapse", style: { marginTop: "8px" } },
+    tiles.map((x) => h("button", {
+      class: `card card--tint ${x.tint} reveal`, style: { textAlign: "left", display: "grid", gap: "10px", cursor: "pointer", border: "none" },
+      onclick: () => navigate(x.view),
+    }, [
+      h("div", { class: "iconbtn", style: { background: "#fff" } }, icon(x.ic)),
+      h("div", {}, [
+        h("div", { class: "display", style: { fontSize: "18px" }, text: x.t }),
+        h("div", { class: "tiny", text: x.d }),
+      ]),
+    ]))
+  );
+
+  /* —— Events-with-friends style "next steps" card (echoes reference) —— */
+  const steps = h("div", { class: "card reveal", style: { background: "var(--sage-2)", border: "none" } }, [
+    h("div", { class: "between" }, [
+      h("h2", { class: "section", text: "Daily warm-up" }),
+      mascot("green", "wink", "float"),
+    ]),
+    h("div", { class: "stack-sm", style: { marginTop: "6px" } }, [
+      stepRow("Set your brand voice", "Make every draft sound like you", () => navigate("profile")),
+      stepRow("Add a few products", "So recommendations get sharp", () => navigate("products")),
+      stepRow("Plan this week’s campaign", "Hooks, copy, SKUs in one go", () => navigate("campaign")),
+    ]),
+  ]);
+  function stepRow(title, sub, onclick) {
+    return h("button", { class: "prod", style: { width: "100%", textAlign: "left", cursor: "pointer", gridTemplateColumns: "1fr auto" }, onclick }, [
+      h("div", {}, [h("div", { class: "prod__name", text: title }), h("div", { class: "prod__meta", text: sub })]),
+      icon("arrow"),
+    ]);
+  }
+
+  /* —— Recent work —— */
+  const lib = Store.get("library");
+  const recent = h("div", { class: "stack reveal" }, [
+    h("div", { class: "between" }, [
+      h("h2", { class: "section", text: "Recent work" }),
+      lib.length ? h("button", { class: "btn btn--ghost btn--sm", onclick: () => navigate("library") }, ["See all"]) : null,
+    ]),
+    lib.length
+      ? h("div", { class: "stack-sm" }, lib.slice(0, 3).map((w) => h("div", { class: "prod", style: { gridTemplateColumns: "40px 1fr auto" } }, [
+          h("div", { class: "prod__emoji", style: { fontSize: "18px" }, text: kindEmoji(w.kind) }),
+          h("div", {}, [h("div", { class: "prod__name", text: w.label }), h("div", { class: "prod__meta", text: new Date(w.at).toLocaleString() })]),
+          h("button", { class: "minibtn", onclick: () => navigate("library") }, icon("arrow")),
+        ])))
+      : h("div", { class: "card card--flat", style: { background: "var(--cream)" } }, [
+          h("div", { class: "tiny", text: "Nothing saved yet — your drafts and ideas will collect here." }),
+        ]),
+  ]);
+
+  page.append(hero, command, h("div", { class: "spacer" }), tileGrid, steps, recent);
+  return page;
+}
+
+function routeIntent(q) {
+  const s = q.toLowerCase();
+  const has = (...w) => w.some((x) => s.includes(x));
+  if (has("campaign", "launch", "promo", "plan", "calendar", "go to market", "gtm")) return { view: "campaign", autorun: false };
+  if (has("idea", "brainstorm", "angle", "hook", "concept", "name", "tagline", "narrative")) return { view: "ideate", autorun: true };
+  if (has("which product", "what to feature", "feature", "sku", "bestseller", "recommend product", "what should i sell")) return { view: "products", autorun: true };
+  if (has("insight", "data", "trend", "performance", "dashboard", "analytics", "report", "market")) return { view: "insights", autorun: false };
+  return { view: "write", autorun: false }; // default: copywriting
+}
+
+function kindEmoji(k) { return ({ copy: "✍️", ideas: "💡", campaign: "🎯", product: "🏷️" })[k] || "⭐"; }
+
+
+/* ===== js/views/write.js ===== */
+/* ============================================================================
+   views/write.js — the copywriting studio
+   ========================================================================== */
+
+const TYPES = [
+  { id: "ad",      label: "Ad",            ic: "spark",  hint: "Hooky, platform-ready ad copy" },
+  { id: "email",   label: "Email",         ic: "mail",   hint: "Subject lines + body" },
+  { id: "landing", label: "Landing page",  ic: "layers", hint: "Hero, sections, CTA" },
+  { id: "social",  label: "Social",        ic: "spark",  hint: "Captions for IG/TikTok/X" },
+  { id: "product", label: "Product page",  ic: "tag",    hint: "Benefit-led PDP copy" },
+  { id: "headline",label: "Headlines",     ic: "wand",   hint: "10 sharp options" },
+];
+const TONES = ["Warm", "Witty", "Bold", "Premium", "Playful", "Minimal", "Hype", "Trustworthy"];
+const LENGTHS = ["Tiny", "Short", "Medium", "Long"];
+
+function WriteView({ navigate, params = {} }) {
+  let type = "social";
+  let tones = new Set(["Witty"]);
+  let length = "Short";
+  let count = 3;
+
+  const page = h("div", { class: "page" });
+  page.append(header("Write", "Copy that sounds like you — across every surface."));
+
+  /* type chips */
+  const typeRow = h("div", { class: "chip-row" });
+  TYPES.forEach((t) => {
+    const chip = h("button", { class: "chip" + (t.id === type ? " is-on" : ""), onclick: () => { type = t.id; paint(); } }, [icon(t.ic), t.label]);
+    chip.dataset.id = t.id;
+    typeRow.append(chip);
+  });
+
+  const brief = h("textarea", {
+    class: "textarea", rows: 3,
+    placeholder: "What’s it for? Drop a messy brief, a product, a feeling — typos welcome.\ne.g. autum candle launch, cosy vibes, push the 2-for-1",
+    value: params.prefill || "",
+  });
+
+  /* tone chips */
+  const toneRow = h("div", { class: "chip-row" });
+  TONES.forEach((t) => {
+    const chip = h("button", { class: "chip" + (tones.has(t) ? " is-on" : ""), onclick: () => { tones.has(t) ? tones.delete(t) : tones.add(t); chip.classList.toggle("is-on"); } }, [t]);
+    toneRow.append(chip);
+  });
+
+  /* length + count */
+  const lenRow = h("div", { class: "chip-row" });
+  LENGTHS.forEach((l) => lenRow.append(h("button", { class: "chip" + (l === length ? " is-on" : ""), onclick: (e) => { length = l; [...lenRow.children].forEach((c) => c.classList.remove("is-on")); e.currentTarget.classList.add("is-on"); } }, [l])));
+
+  const countInput = h("input", { type: "range", min: 1, max: 6, value: count, class: "range" });
+  const countLabel = h("span", { class: "display", style: { fontSize: "20px", minWidth: "22px", textAlign: "center" }, text: String(count) });
+  countInput.addEventListener("input", () => { count = +countInput.value; countLabel.textContent = count; });
+
+  const controls = h("div", { class: "card stack", style: { marginTop: "4px" } }, [
+    field("What are we writing?", typeRow),
+    field("Your brief", brief),
+    field("Tone (pick any)", toneRow),
+    field("Length", lenRow),
+    h("div", { class: "field" }, [
+      h("label", { text: "How many variations?" }),
+      h("div", { class: "row" }, [countInput, countLabel]),
+    ]),
+  ]);
+
+  const genBtn = h("button", { class: "btn btn--ink btn--block", style: { marginTop: "4px" }, onclick: run }, [icon("wand"), "Draft it"]);
+
+  const results = h("div", { class: "stack", style: { marginTop: "20px" } });
+
+  function field(label, control) {
+    return h("div", { class: "field", style: { marginBottom: 0 } }, [h("label", { text: label }), control]);
+  }
+
+  function paint() {
+    [...typeRow.children].forEach((c) => c.classList.toggle("is-on", c.dataset.id === type));
+  }
+
+  function run() {
+    if (!hasKey()) { toast("Add your API key in Profile → Settings", "err"); navigate("profile"); return; }
+    const b = brief.value.trim();
+    if (!b) { toast("Give me a brief first 🙂", "err"); brief.focus(); return; }
+
+    const t = TYPES.find((x) => x.id === type);
+    const toneStr = [...tones].join(", ") || "on-brand";
+    const system = `${CO_PILOT_RULES}\n\n${brandContext()}`;
+    const user = [
+      `TASK: Write ${type === "headline" ? `${Math.max(count, 8)} headline options` : `${count} distinct ${t.label.toLowerCase()} option${count > 1 ? "s" : ""}`}.`,
+      `BRIEF (may contain typos/shorthand — interpret generously): ${b}`,
+      `TONE: ${toneStr}. LENGTH: ${length}.`,
+      type === "email" ? "For each option include a subject line and a short body." : "",
+      type === "landing" ? "Structure each as: Hero headline, subhead, 2–3 benefit bullets, CTA." : "",
+      type === "social" ? "Make them scroll-stopping; vary the hook style across options. Suggest a CTA line each." : "",
+      `Number each option clearly. After the options, add one short line: "Push it further →" with a single provocative idea I might not have considered.`,
+    ].filter(Boolean).join("\n");
+
+    results.innerHTML = "";
+    const label = `${count}× ${t.label} · ${toneStr}`;
+    const { node } = resultCard({
+      label, system, user, kind: "copy",
+      meta: { type, tones: [...tones], length, brief: b },
+    });
+    results.append(node);
+    results.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  page.append(controls, genBtn, results);
+
+  // autorun from command bar
+  if (params.prefill && params.autorun && hasKey()) setTimeout(run, 100);
+
+  return page;
+}
+
+function header(title, sub) {
+  return h("div", { class: "stack-sm" }, [
+    h("h1", { class: "page-title", text: title }),
+    h("p", { class: "lead", text: sub }),
+  ]);
+}
+
+
+/* ===== js/views/ideate.js ===== */
+/* ============================================================================
+   views/ideate.js — brainstorming / creative ideation
+   ========================================================================== */
+
+const MODES = [
+  { id: "angles",    label: "Angles",     ic: "target", prompt: "distinct strategic ANGLES (the core idea / point of view) for the brief. For each: a 3–6 word name, one sentence on the insight behind it, and why it could work." },
+  { id: "hooks",     label: "Hooks",      ic: "wand",   prompt: "scroll-stopping HOOKS / opening lines. Vary the device (question, bold claim, pattern interrupt, story, stat, contrarian). Keep each under 15 words." },
+  { id: "names",     label: "Names",      ic: "tag",    prompt: "memorable NAMES (for a product, campaign or collection). Mix styles: playful, premium, descriptive, coined. Add a one-line rationale each." },
+  { id: "narrative", label: "Narratives", ic: "bulb",   prompt: "campaign NARRATIVES / story worlds. For each: a title, the emotional throughline, and how it could play across channels." },
+  { id: "taglines",  label: "Taglines",   ic: "spark",  prompt: "short TAGLINES. Range from safe to surprising. No clichés." },
+  { id: "wildcard",  label: "Wildcards",  ic: "star",   prompt: "deliberately UNEXPECTED ideas that push outside the obvious — provocations to react to, not safe bets. Flag each with why it’s risky and what’s exciting about it." },
+];
+
+function IdeateView({ navigate, params = {} }) {
+  let mode = "angles";
+  let count = 5;
+
+  const page = h("div", { class: "page" });
+  page.append(
+    h("div", { class: "stack-sm" }, [
+      h("h1", { class: "page-title", html: `Brainstorm <span class="italic-accent">together</span>` }),
+      h("p", { class: "lead", text: "Divergent ideas to react to — not a finished answer. You pick what flies." }),
+    ])
+  );
+
+  const modeRow = h("div", { class: "chip-row" });
+  MODES.forEach((m) => {
+    const chip = h("button", { class: "chip" + (m.id === mode ? " is-on" : ""), onclick: () => { mode = m.id; [...modeRow.children].forEach((c) => c.classList.toggle("is-on", c.dataset.id === m.id)); } }, [icon(m.ic), m.label]);
+    chip.dataset.id = m.id;
+    modeRow.append(chip);
+  });
+
+  const topic = h("textarea", {
+    class: "textarea", rows: 3,
+    placeholder: "What are we cracking? A product, a moment, a problem…\ne.g. get gen-z excited about a boring reusable bottle",
+    value: params.prefill || "",
+  });
+
+  const countInput = h("input", { type: "range", min: 3, max: 10, value: count, class: "range" });
+  const countLabel = h("span", { class: "display", style: { fontSize: "20px", minWidth: "22px", textAlign: "center" }, text: String(count) });
+  countInput.addEventListener("input", () => { count = +countInput.value; countLabel.textContent = count; });
+
+  const controls = h("div", { class: "card stack" }, [
+    h("div", { class: "field", style: { marginBottom: 0 } }, [h("label", { text: "Mode" }), modeRow]),
+    h("div", { class: "field", style: { marginBottom: 0 } }, [h("label", { text: "The challenge" }), topic]),
+    h("div", { class: "field", style: { marginBottom: 0 } }, [h("label", { text: "How many ideas?" }), h("div", { class: "row" }, [countInput, countLabel])]),
+  ]);
+
+  const genBtn = h("button", { class: "btn btn--accent btn--block", onclick: run }, [icon("spark"), "Spark ideas"]);
+  const results = h("div", { class: "stack", style: { marginTop: "20px" } });
+
+  function run() {
+    if (!hasKey()) { toast("Add your API key in Profile → Settings", "err"); navigate("profile"); return; }
+    const t = topic.value.trim();
+    if (!t) { toast("What should we brainstorm? 💭", "err"); topic.focus(); return; }
+    const m = MODES.find((x) => x.id === mode);
+
+    const system = `${CO_PILOT_RULES}\n\n${brandContext()}\n\nYou are in BRAINSTORM mode. Prize originality and range over polish. It is good to be a little weird.`;
+    const user = [
+      `Generate ${count} ${m.prompt}`,
+      `CHALLENGE (interpret loosely, fix typos): ${t}`,
+      `Number them. Keep each tight and skimmable.`,
+      `End with: "Want me to build any of these out?" and name the 2 you'd personally chase, with a one-line reason.`,
+    ].join("\n");
+
+    results.innerHTML = "";
+    const { node } = resultCard({
+      label: `${count} ${m.label.toLowerCase()}`, system, user, kind: "ideas",
+      meta: { mode, topic: t },
+      tweaks: [
+        { label: "Weirder", icon: "star", instr: "Push these much further / weirder. Less safe." },
+        { label: "More on-brand", icon: "check", instr: "Pull these back to be more clearly on-brand and feasible." },
+        { label: "Combine 2", icon: "wand", instr: "Pick the two strongest and merge them into one bigger idea." },
+        { label: "+5 more", icon: "plus", instr: "Add 5 more fresh ideas that don't repeat the above." },
+      ],
+    });
+    results.append(node);
+    results.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  page.append(controls, genBtn, results);
+  if (params.prefill && params.autorun && hasKey()) setTimeout(run, 100);
+  return page;
+}
+
+
+/* ===== js/views/campaign.js ===== */
+/* ============================================================================
+   views/campaign.js — end-to-end campaign planner
+   ========================================================================== */
+
+const GOALS = ["Awareness", "Launch", "Sales / promo", "Retention", "Re-engagement", "Seasonal push"];
+const CHANNELS = ["Email", "Instagram", "TikTok", "Paid social", "Landing page", "SMS"];
+const SEASONS = ["Right now", "Spring", "Summer", "Autumn", "Winter", "Holiday"];
+
+function CampaignView({ navigate, params = {} }) {
+  let goal = "Launch";
+  let channels = new Set(["Email", "Instagram"]);
+  let season = "Right now";
+
+  const page = h("div", { class: "page" });
+  page.append(
+    h("div", { class: "stack-sm" }, [
+      h("h1", { class: "page-title", html: `Plan a <span class="italic-accent">campaign</span>` }),
+      h("p", { class: "lead", text: "From goal to concept to copy to which SKUs to feature — in one pass." }),
+    ])
+  );
+
+  const goalRow = chipRow(GOALS, [goal], (val) => { goal = val; }, true);
+  const chanRow = chipRow(CHANNELS, [...channels], (val) => { channels.has(val) ? channels.delete(val) : channels.add(val); });
+  const seasonRow = chipRow(SEASONS, [season], (val) => { season = val; }, true);
+
+  const ctx = h("textarea", {
+    class: "textarea", rows: 3,
+    placeholder: "Anything I should know? Budget, offer, must-include products, dates, vibe…\ne.g. £ tight, lean into cosy season, hero the candle + throw bundle",
+    value: params.prefill || "",
+  });
+
+  const includeData = h("div", { class: "toggle is-on", role: "switch", "aria-checked": "true", tabindex: 0 });
+  let useCatalog = true;
+  const toggleData = () => { useCatalog = !useCatalog; includeData.classList.toggle("is-on", useCatalog); includeData.setAttribute("aria-checked", String(useCatalog)); };
+  includeData.addEventListener("click", toggleData);
+  includeData.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggleData(); } });
+
+  const controls = h("div", { class: "card stack" }, [
+    labelled("Goal", goalRow),
+    labelled("Channels", chanRow),
+    labelled("Timing", seasonRow),
+    labelled("Context & constraints", ctx),
+    h("div", { class: "between", style: { paddingTop: "4px" } }, [
+      h("div", {}, [
+        h("div", { style: { fontWeight: 700, fontSize: "13.5px" }, text: "Use my product catalog" }),
+        h("div", { class: "tiny", text: `${Store.get("catalog").length} products · powers SKU recommendations` }),
+      ]),
+      includeData,
+    ]),
+  ]);
+
+  const genBtn = h("button", { class: "btn btn--ink btn--block", onclick: run }, [icon("target"), "Build the plan"]);
+  const results = h("div", { class: "stack", style: { marginTop: "20px" } });
+
+  function run() {
+    if (!hasKey()) { toast("Add your API key in Profile → Settings", "err"); navigate("profile"); return; }
+    const c = [...channels].join(", ") || "owned channels";
+    const extra = ctx.value.trim();
+
+    let catalogBlock = "";
+    if (useCatalog) {
+      const lines = Store.get("catalog").map((p) =>
+        `- ${p.name} (${p.category}) £${p.price}, margin ${p.margin}%, ${p.season}, trend ${p.trend > 0 ? "+" : ""}${p.trend}%, ${p.units} units sold, stock ${p.stock}`
+      ).join("\n");
+      catalogBlock = `\n\nPRODUCT CATALOG (use this to recommend exactly which SKUs to feature and why — consider margin, trend, seasonality and stock):\n${lines}`;
+    }
+
+    const system = `${CO_PILOT_RULES}\n\n${brandContext()}\n\nYou are acting as a senior brand strategist. Be concrete and decisive, but offer choices where it matters. Use clear ## section headings.`;
+    const user = [
+      `Build a campaign plan.`,
+      `GOAL: ${goal}. TIMING: ${season}. CHANNELS: ${c}.`,
+      extra ? `EXTRA CONTEXT (typos ok): ${extra}` : "",
+      catalogBlock,
+      ``,
+      `Structure the plan with these sections, using "## " headings:`,
+      `## The big idea — 2 concept options (named), each one tight paragraph. Mark your recommended one.`,
+      `## Hooks & angles — 4 sharp hooks.`,
+      useCatalog ? `## Hero products — pick 2–4 SKUs to feature with a one-line reason each (tie to goal/season/margin/trend).` : `## Hero products — what kinds of products to feature and why.`,
+      `## Channel plan — for each channel, the role it plays + one ready-to-use sample piece of copy.`,
+      `## 7-step timeline — a simple week-by-week or beat-by-beat rollout.`,
+      `## Watch-outs — 2 risks and how to dodge them.`,
+      ``,
+      `Finish with: "Your move →" and 2 decisions you need from me to go deeper.`,
+    ].filter(Boolean).join("\n");
+
+    results.innerHTML = "";
+    const { node } = resultCard({
+      label: `${goal} campaign · ${season}`, system, user, kind: "campaign",
+      meta: { goal, channels: [...channels], season, useCatalog },
+      tweaks: [
+        { label: "Bolder", icon: "star", instr: "Make the big idea bolder and more distinctive." },
+        { label: "Cheaper to run", icon: "check", instr: "Re-cut this for a very lean budget — organic-first, low production." },
+        { label: "Just the copy", icon: "write", instr: "Strip to only the ready-to-use copy pieces, by channel." },
+        { label: "Tighter timeline", icon: "calendar", instr: "Compress the timeline into a fast 7-day sprint." },
+      ],
+    });
+    results.append(node);
+    results.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  page.append(controls, genBtn, results);
+  if (params.prefill && params.autorun && hasKey()) setTimeout(run, 100);
+  return page;
+
+  // helpers
+  function labelled(label, control) { return h("div", { class: "field", style: { marginBottom: 0 } }, [h("label", { text: label }), control]); }
+}
+
+function chipRow(items, active, onToggle, single = false) {
+  const row = h("div", { class: "chip-row" });
+  const set = new Set(active);
+  items.forEach((it) => {
+    const chip = h("button", { class: "chip" + (set.has(it) ? " is-on" : "") }, [it]);
+    chip.addEventListener("click", () => {
+      if (single) { [...row.children].forEach((c) => c.classList.remove("is-on")); chip.classList.add("is-on"); }
+      else chip.classList.toggle("is-on");
+      onToggle(it);
+    });
+    row.append(chip);
+  });
+  return row;
+}
+
+
+/* ===== js/views/products.js ===== */
+/* ============================================================================
+   views/products.js — catalog + smart SKU recommendations
+   ========================================================================== */
+
+const GOALS_PROD = ["Max revenue", "Move stock", "New launch", "High margin", "Seasonal", "Trending"];
+
+function ProductsView({ navigate, params = {} }) {
+  const page = h("div", { class: "page" });
+  page.append(
+    h("div", { class: "stack-sm" }, [
+      h("h1", { class: "page-title", html: `What to <span class="italic-accent">feature</span>` }),
+      h("p", { class: "lead", text: "Tell me the goal — I’ll rank which products to put forward, and why." }),
+    ])
+  );
+
+  /* —— recommendation panel —— */
+  let goal = "Max revenue";
+  const goalRow = h("div", { class: "chip-row" });
+  GOALS_PROD.forEach((g) => {
+    const chip = h("button", { class: "chip" + (g === goal ? " is-on" : ""), onclick: () => { goal = g; [...goalRow.children].forEach((c) => c.classList.remove("is-on")); chip.classList.add("is-on"); } }, [g]);
+    goalRow.append(chip);
+  });
+  const audience = h("input", { class: "input", placeholder: "Audience / segment (optional) — e.g. gift shoppers, new customers", value: params.prefill && /gift|new|loyal|men|women|gen/i.test(params.prefill) ? params.prefill : "" });
+
+  const recPanel = h("div", { class: "card stack", style: { background: "var(--pink-2)", border: "none" } }, [
+    h("div", { class: "between" }, [h("h2", { class: "section", text: "Recommend SKUs" }), mascot("pink", "cool", "float")]),
+    h("div", { class: "field", style: { marginBottom: 0 } }, [h("label", { text: "Goal" }), goalRow]),
+    audience,
+    h("button", { class: "btn btn--ink btn--block", onclick: recommend }, [icon("wand"), "Pick what to feature"]),
+  ]);
+  const recResult = h("div", { class: "stack", style: { marginTop: "16px" } });
+
+  function recommend() {
+    if (!hasKey()) { toast("Add your API key in Profile → Settings", "err"); navigate("profile"); return; }
+    const cat = Store.get("catalog");
+    if (!cat.length) { toast("Add a few products first", "err"); return; }
+
+    const lines = cat.map((p) => `- ${p.name} | ${p.category} | £${p.price} | margin ${p.margin}% | ${p.season} | trend ${p.trend > 0 ? "+" : ""}${p.trend}% | ${p.units} sold | rating ${p.rating} | stock ${p.stock}`).join("\n");
+    const aud = audience.value.trim();
+
+    const system = `${CO_PILOT_RULES}\n\n${brandContext()}\n\nYou are a merchandising + growth analyst. Be decisive and quantitative where you can. Use a ## heading then a clean ranked list.`;
+    const user = [
+      `From the catalog, recommend which products to FEATURE for this goal: ${goal}.`,
+      aud ? `AUDIENCE: ${aud}` : "",
+      ``,
+      `CATALOG:\n${lines}`,
+      ``,
+      `Return:`,
+      `## Top picks — a ranked list of 3–5 products. For each: the product name in bold, a confidence score /100, and one crisp sentence tying it to the goal (cite the relevant numbers like margin/trend/stock).`,
+      `Then "## Bundle idea" — one smart pairing and why it lifts basket size.`,
+      `Then "## Skip for now" — 1–2 products to hold back, with the reason.`,
+      `Finish with one line: "Want copy for these? →".`,
+    ].filter(Boolean).join("\n");
+
+    recResult.innerHTML = "";
+    const { node } = resultCard({
+      label: `Picks for: ${goal}`, system, user, kind: "product",
+      meta: { goal, audience: aud },
+      tweaks: [
+        { label: "Explain scores", icon: "bulb", instr: "Briefly explain how you scored each pick." },
+        { label: "More aggressive", icon: "star", instr: "Be more aggressive — prioritise upside even if riskier." },
+        { label: "Safer picks", icon: "check", instr: "Re-rank for the safest, most reliable choices." },
+        { label: "Write the copy", icon: "write", instr: "Now write one short headline + line of copy for each top pick." },
+      ],
+    });
+    recResult.append(node);
+    recResult.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  /* —— catalog list (editable) —— */
+  const catalogWrap = h("div", { class: "stack" });
+  const renderCatalog = () => {
+    catalogWrap.innerHTML = "";
+    const cat = Store.get("catalog");
+    catalogWrap.append(
+      h("div", { class: "between" }, [
+        h("h2", { class: "section", text: `Your catalog · ${cat.length}` }),
+        h("button", { class: "btn btn--ghost btn--sm", onclick: () => editProduct(null) }, [icon("plus"), "Add"]),
+      ])
+    );
+    if (!cat.length) {
+      catalogWrap.append(h("div", { class: "empty" }, [mascot("sky", "wow", ""), h("h3", { text: "No products yet" }), h("button", { class: "btn btn--accent btn--sm", onclick: () => editProduct(null) }, ["Add your first"])]));
+      return;
+    }
+    cat.forEach((p) => {
+      const row = h("div", { class: "prod", style: { gridTemplateColumns: "44px 1fr auto auto", cursor: "pointer" }, onclick: () => editProduct(p) }, [
+        h("div", { class: "prod__emoji", text: p.emoji || "📦" }),
+        h("div", {}, [
+          h("div", { class: "prod__name", text: p.name }),
+          h("div", { class: "prod__meta", text: `${p.category} · £${p.price} · margin ${p.margin}%` }),
+        ]),
+        h("div", { class: "row gap-sm hide-mobile" }, [
+          p.trend >= 30 ? h("span", { class: "badge hot", text: `🔥 +${p.trend}%` }) : null,
+          p.stock === "Low" ? h("span", { class: "badge", style: { background: "var(--pink-2)", color: "var(--accent-2)" }, text: "Low stock" }) : null,
+        ]),
+        icon("arrow"),
+      ]);
+      catalogWrap.append(row);
+    });
+  };
+  Store.subscribe("catalog", renderCatalog);
+  renderCatalog();
+
+  page.append(recPanel, recResult, h("div", { class: "spacer" }), catalogWrap);
+  if (params.prefill && params.autorun && hasKey()) setTimeout(recommend, 100);
+  return page;
+}
+
+/* —— add / edit product modal —— */
+function editProduct(p) {
+  const isNew = !p;
+  const d = p || { emoji: "📦", name: "", category: "", price: 0, margin: 50, season: "All-year", trend: 0, units: 0, rating: 4.5, stock: "Mid" };
+  const f = {};
+  const mk = (key, label, type = "text", extra = {}) => {
+    const inp = h("input", { class: "input", type, value: d[key], ...extra });
+    f[key] = inp;
+    return h("div", { class: "field" }, [h("label", { text: label }), inp]);
+  };
+  const seasonSel = h("select", { class: "select" }, ["All-year", "Spring", "Summer", "Autumn", "Winter", "Holiday"].map((s) => h("option", { value: s, selected: s === d.season, text: s })));
+  const stockSel = h("select", { class: "select" }, ["High", "Mid", "Low"].map((s) => h("option", { value: s, selected: s === d.stock, text: s })));
+  f.season = seasonSel; f.stock = stockSel;
+
+  const body = h("div", {}, [
+    h("div", { class: "grid-2 collapse" }, [mk("emoji", "Emoji"), mk("name", "Name")]),
+    mk("category", "Category"),
+    h("div", { class: "grid-2 collapse" }, [mk("price", "Price (£)", "number", { min: 0, step: "0.01" }), mk("margin", "Margin (%)", "number", { min: 0, max: 100 })]),
+    h("div", { class: "grid-2 collapse" }, [h("div", { class: "field" }, [h("label", { text: "Season" }), seasonSel]), mk("trend", "Trend (%)", "number")]),
+    h("div", { class: "grid-2 collapse" }, [mk("units", "Units sold", "number", { min: 0 }), h("div", { class: "field" }, [h("label", { text: "Stock" }), stockSel])]),
+    h("div", { class: "row", style: { marginTop: "6px" } }, [
+      h("button", { class: "btn btn--ink flex-1", onclick: save }, [icon("save"), isNew ? "Add product" : "Save"]),
+      !isNew ? h("button", { class: "btn btn--ghost", onclick: () => { Store.removeProduct(p.id); toast("Removed"); modal.close(); } }, icon("trash")) : null,
+    ]),
+  ]);
+  const modal = openModal({ title: isNew ? "Add product" : "Edit product", body });
+
+  function save() {
+    const out = {
+      emoji: f.emoji.value || "📦",
+      name: f.name.value.trim() || "Untitled",
+      category: f.category.value.trim() || "General",
+      price: +f.price.value || 0,
+      margin: +f.margin.value || 0,
+      season: f.season.value,
+      trend: +f.trend.value || 0,
+      units: +f.units.value || 0,
+      rating: d.rating,
+      stock: f.stock.value,
+    };
+    if (isNew) Store.addProduct(out); else Store.updateProduct(p.id, out);
+    toast(isNew ? "Added" : "Saved", "ok");
+    modal.close();
+  }
+}
+
+
+/* ===== js/views/insights.js ===== */
+/* ============================================================================
+   views/insights.js — visual business context + AI analyst
+   ----------------------------------------------------------------------------
+   Charts are hand-built SVG (no libraries) so it stays zero-dependency and
+   loads instantly from GitHub Pages. Data is derived from your catalog.
+   ========================================================================== */
+
+function InsightsView({ navigate }) {
+  const cat = Store.get("catalog");
+  const page = h("div", { class: "page" });
+  page.append(
+    h("div", { class: "stack-sm" }, [
+      h("h1", { class: "page-title", html: `Business at a <span class="italic-accent">glance</span>` }),
+      h("p", { class: "lead", text: "The numbers behind the ideas — simple, visual, decision-ready." }),
+    ])
+  );
+
+  /* —— derived metrics —— */
+  const revenue = cat.reduce((s, p) => s + p.price * p.units, 0);
+  const avgMargin = cat.length ? Math.round(cat.reduce((s, p) => s + p.margin, 0) / cat.length) : 0;
+  const units = cat.reduce((s, p) => s + p.units, 0);
+  const rising = cat.filter((p) => p.trend >= 25).length;
+
+  const kpis = h("div", { class: "grid-2 collapse reveal" }, [
+    kpi("Est. revenue", `£${fmt(revenue)}`, "+12%", "up", "tint-butter"),
+    kpi("Avg margin", `${avgMargin}%`, "+3pt", "up", "tint-sage"),
+    kpi("Units sold", fmt(units), "+8%", "up", "tint-sky"),
+    kpi("Rising SKUs", String(rising), `${rising} hot`, "up", "tint-pink"),
+  ]);
+
+  /* —— Audience-flow style curve (echoes the reference screen) —— */
+  const flowCard = h("div", { class: "card reveal" }, [
+    h("div", { class: "between" }, [
+      h("h2", { class: "section", text: "Audience flow" }),
+      h("span", { class: "badge", text: "by hour" }),
+    ]),
+    h("p", { class: "tiny", style: { marginTop: "-2px" }, text: "When your audience is most active — best windows to post & send." }),
+    flowChart(),
+  ]);
+
+  /* —— Revenue by category bars —— */
+  const byCat = aggregateBy(cat, "category", (p) => p.price * p.units);
+  const catCard = h("div", { class: "card reveal" }, [
+    h("h2", { class: "section", text: "Revenue by category" }),
+    barChart(byCat),
+  ]);
+
+  /* —— Margin vs trend scatter (opportunity map) —— */
+  const scatterCard = h("div", { class: "card reveal" }, [
+    h("div", { class: "between" }, [h("h2", { class: "section", text: "Opportunity map" }), mascot("grape", "cool", "")]),
+    h("p", { class: "tiny", style: { marginTop: "-2px" }, text: "Top-right = high margin & rising. Great to feature." }),
+    scatterChart(cat),
+  ]);
+
+  /* —— AI analyst —— */
+  const analystBtn = h("button", { class: "btn btn--ink btn--block", onclick: analyse }, [icon("bulb"), "Read the room — get insights"]);
+  const analystOut = h("div", { class: "stack", style: { marginTop: "16px" } });
+
+  function analyse() {
+    if (!hasKey()) { toast("Add your API key in Profile → Settings", "err"); navigate("profile"); return; }
+    const lines = cat.map((p) => `- ${p.name} (${p.category}) £${p.price}, margin ${p.margin}%, ${p.season}, trend ${p.trend > 0 ? "+" : ""}${p.trend}%, ${p.units} units, stock ${p.stock}`).join("\n");
+    const system = `${CO_PILOT_RULES}\n\n${brandContext()}\n\nYou are a pragmatic business analyst for a small team. Plain language, no jargon. Use ## headings.`;
+    const user = [
+      `Here is the current product data (est. revenue £${fmt(revenue)}, avg margin ${avgMargin}%, ${fmt(units)} units):`,
+      lines,
+      ``,
+      `Give me:`,
+      `## What's working — 2–3 clear wins.`,
+      `## Watch this — 2 risks or soft spots (e.g. low stock on rising items, thin margin).`,
+      `## Opportunities — 3 concrete moves (which products to push, bundle ideas, a market/seasonal angle).`,
+      `## Growth bet — one bigger idea for global or new-segment growth.`,
+      `Keep it short and skimmable. End with: "Want a campaign around any of these? →".`,
+    ].join("\n");
+
+    analystOut.innerHTML = "";
+    const { node } = resultCard({
+      label: "mochi’s read", system, user, kind: "ideas",
+      meta: { kind: "insights" },
+      tweaks: [
+        { label: "More numbers", icon: "chart", instr: "Be more quantitative — reference specific figures." },
+        { label: "One thing only", icon: "target", instr: "If I could do ONE thing this week, what is it? Just that." },
+        { label: "Global angle", icon: "spark", instr: "Focus on international / new-market growth opportunities." },
+      ],
+    });
+    analystOut.append(node);
+    analystOut.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  page.append(kpis, flowCard, catCard, scatterCard, h("div", { class: "spacer" }), analystBtn, analystOut);
+  return page;
+}
+
+/* ----------------------------- chart builders --------------------------- */
+
+function kpi(label, value, delta, dir, tint) {
+  return h("div", { class: `tile ${tint}`, style: { border: "none" } }, [
+    h("div", { class: "tile__l", text: label }),
+    h("div", { class: "tile__k", text: value }),
+    h("div", { class: `delta ${dir}`, text: delta }),
+  ]);
+}
+
+/* Smooth audience-flow curve with a highlighted peak window. */
+function flowChart() {
+  const W = 320, H = 150, pad = 8;
+  const pts = [22, 30, 26, 40, 55, 73, 68, 50, 62, 78, 60, 38]; // hourly %
+  const max = 100;
+  const step = (W - pad * 2) / (pts.length - 1);
+  const xy = pts.map((v, i) => [pad + i * step, H - pad - (v / max) * (H - pad * 2)]);
+  const path = smoothPath(xy);
+  const peakI = pts.indexOf(Math.max(...pts));
+  const [px, py] = xy[peakI];
+
+  const labels = ["6a", "8a", "10a", "12p", "2p", "4p", "6p", "8p", "10p", "12a"];
+  const wrap = h("div", { class: "chart-wrap", style: { marginTop: "10px" } });
+  wrap.innerHTML = `
+    <svg viewBox="0 0 ${W} ${H + 24}" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="flowfill" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="var(--accent)" stop-opacity=".22"/>
+          <stop offset="100%" stop-color="var(--accent)" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <rect x="${px - step * 0.6}" y="${pad}" width="${step * 1.2}" height="${H - pad * 2}" fill="var(--pink-2)" rx="8"/>
+      <path d="${path} L ${xy[xy.length - 1][0]} ${H - pad} L ${xy[0][0]} ${H - pad} Z" fill="url(#flowfill)"/>
+      <path d="${path}" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round"/>
+      ${xy.map(([x, y], i) => i === peakI ? `<circle cx="${x}" cy="${y}" r="6" fill="var(--ink)"/><circle cx="${x}" cy="${y}" r="11" fill="none" stroke="var(--ink)" stroke-width="1.5" opacity=".25"/>` : `<circle cx="${x}" cy="${y}" r="3" fill="#fff" stroke="var(--accent)" stroke-width="2"/>`).join("")}
+      <text x="${px}" y="${py - 16}" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="15" fill="var(--ink)">${pts[peakI]}%</text>
+      ${[0, 2, 4, 6, 8, 10].map((i) => `<text x="${pad + i * step}" y="${H + 14}" text-anchor="middle" font-size="9" fill="var(--muted)" font-family="Hanken Grotesk">${labels[i / 2]}</text>`).join("")}
+    </svg>`;
+  return wrap;
+}
+
+function barChart(data) {
+  const max = Math.max(...data.map((d) => d.value), 1);
+  const tints = ["var(--butter)", "var(--pink)", "var(--sky)", "var(--sage)", "var(--grape)", "var(--peach)", "var(--coral)"];
+  const wrap = h("div", { class: "stack-sm", style: { marginTop: "12px" } });
+  data.sort((a, b) => b.value - a.value).slice(0, 6).forEach((d, i) => {
+    const pct = Math.round((d.value / max) * 100);
+    wrap.append(h("div", {}, [
+      h("div", { class: "between", style: { marginBottom: "4px" } }, [
+        h("span", { style: { fontWeight: 600, fontSize: "13px" }, text: d.key }),
+        h("span", { class: "tiny", text: `£${fmt(d.value)}` }),
+      ]),
+      h("div", { style: { height: "14px", background: "var(--line)", borderRadius: "99px", overflow: "hidden" } }, [
+        h("i", { style: { display: "block", height: "100%", width: pct + "%", background: tints[i % tints.length], borderRadius: "99px", transition: "width .6s var(--spring)" } }),
+      ]),
+    ]));
+  });
+  return wrap;
+}
+
+function scatterChart(cat) {
+  const W = 320, H = 200, pad = 28;
+  const wrap = h("div", { class: "chart-wrap", style: { marginTop: "10px" } });
+  const x = (trend) => pad + ((trend + 10) / 75) * (W - pad * 2);  // trend -10..65
+  const y = (margin) => H - pad - (margin / 100) * (H - pad * 2);   // margin 0..100
+  const dots = cat.map((p) => {
+    const cx = Math.max(pad, Math.min(W - pad, x(p.trend)));
+    const cy = Math.max(pad, Math.min(H - pad, y(p.margin)));
+    const hot = p.trend >= 30 && p.margin >= 60;
+    return `<g><circle cx="${cx}" cy="${cy}" r="${hot ? 9 : 6}" fill="${hot ? "var(--accent)" : "var(--sky)"}" opacity="${hot ? 1 : .85}"/><text x="${cx}" y="${cy - 11}" text-anchor="middle" font-size="8.5" fill="var(--ink-soft)" font-family="Hanken Grotesk">${p.emoji}</text></g>`;
+  }).join("");
+  wrap.innerHTML = `
+    <svg viewBox="0 0 ${W} ${H + 6}" xmlns="http://www.w3.org/2000/svg">
+      <line x1="${pad}" y1="${H - pad}" x2="${W - pad}" y2="${H - pad}" stroke="var(--line)" stroke-width="1.5"/>
+      <line x1="${pad}" y1="${pad}" x2="${pad}" y2="${H - pad}" stroke="var(--line)" stroke-width="1.5"/>
+      <line x1="${(W) / 2}" y1="${pad}" x2="${W / 2}" y2="${H - pad}" stroke="var(--line)" stroke-dasharray="3 4"/>
+      <line x1="${pad}" y1="${(H - pad + pad) / 2}" x2="${W - pad}" y2="${(H - pad + pad) / 2}" stroke="var(--line)" stroke-dasharray="3 4"/>
+      ${dots}
+      <text x="${W - pad}" y="${H - pad + 16}" text-anchor="end" font-size="9" fill="var(--muted)" font-family="Hanken Grotesk">trend →</text>
+      <text x="${pad - 6}" y="${pad + 2}" text-anchor="end" font-size="9" fill="var(--muted)" font-family="Hanken Grotesk" transform="rotate(-90 ${pad - 6} ${pad + 2})">margin →</text>
+    </svg>`;
+  return wrap;
+}
+
+/* ----------------------------- helpers ---------------------------------- */
+function aggregateBy(arr, key, valFn) {
+  const m = new Map();
+  arr.forEach((x) => m.set(x[key], (m.get(x[key]) || 0) + valFn(x)));
+  return [...m.entries()].map(([k, v]) => ({ key: k, value: v }));
+}
+function smoothPath(pts) {
+  if (pts.length < 2) return "";
+  let d = `M ${pts[0][0]} ${pts[0][1]}`;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const [x0, y0] = pts[i], [x1, y1] = pts[i + 1];
+    const cx = (x0 + x1) / 2;
+    d += ` C ${cx} ${y0}, ${cx} ${y1}, ${x1} ${y1}`;
+  }
+  return d;
+}
+function fmt(n) {
+  if (n >= 1e6) return (n / 1e6).toFixed(1) + "M";
+  if (n >= 1e3) return (n / 1e3).toFixed(1) + "k";
+  return String(Math.round(n));
+}
+
+
+/* ===== js/views/library.js ===== */
+/* ============================================================================
+   views/library.js — saved work
+   ========================================================================== */
+
+const FILTERS = [
+  { id: "all", label: "All" },
+  { id: "copy", label: "Copy" },
+  { id: "ideas", label: "Ideas" },
+  { id: "campaign", label: "Campaigns" },
+  { id: "product", label: "Products" },
+];
+
+function LibraryView({ navigate }) {
+  let filter = "all";
+  const page = h("div", { class: "page" });
+  page.append(
+    h("div", { class: "stack-sm" }, [
+      h("h1", { class: "page-title", text: "Library" }),
+      h("p", { class: "lead", text: "Everything you’ve saved — reopen, tweak, copy or export." }),
+    ])
+  );
+
+  const filterRow = h("div", { class: "chip-row" });
+  FILTERS.forEach((fl) => {
+    const chip = h("button", { class: "chip" + (fl.id === filter ? " is-on" : ""), onclick: () => { filter = fl.id; [...filterRow.children].forEach((c) => c.classList.remove("is-on")); chip.classList.add("is-on"); render(); } }, [fl.label]);
+    filterRow.append(chip);
+  });
+
+  const list = h("div", { class: "stack" });
+
+  function render() {
+    list.innerHTML = "";
+    const items = Store.get("library").filter((w) => filter === "all" || w.kind === filter);
+    if (!items.length) {
+      list.append(h("div", { class: "empty" }, [
+        mascot("butter", "happy", "float"),
+        h("h3", { text: "Nothing here yet" }),
+        h("p", { class: "tiny", text: "Save a draft or idea and it’ll appear here." }),
+        h("button", { class: "btn btn--accent btn--sm", onclick: () => navigate("write") }, [icon("write"), "Start writing"]),
+      ]));
+      return;
+    }
+    items.forEach((w) => {
+      const card = h("div", { class: "prod", style: { gridTemplateColumns: "40px 1fr auto", cursor: "pointer" }, onclick: () => view(w) }, [
+        h("div", { class: "prod__emoji", style: { fontSize: "18px" }, text: emoji(w.kind) }),
+        h("div", {}, [
+          h("div", { class: "prod__name", text: w.label }),
+          h("div", { class: "prod__meta", text: `${new Date(w.at).toLocaleDateString()} · ${preview(w.text)}` }),
+        ]),
+        icon("arrow"),
+      ]);
+      list.append(card);
+    });
+  }
+  Store.subscribe("library", render);
+  render();
+
+  function view(w) {
+    const bodyText = h("div", { class: "result__body", html: md(w.text) });
+    const body = h("div", {}, [
+      h("div", { class: "row gap-sm", style: { marginBottom: "12px" } }, [
+        h("button", { class: "btn btn--ghost btn--sm", onclick: () => copyText(stripMd(w.text)) }, [icon("copy"), "Copy"]),
+        h("button", { class: "btn btn--ghost btn--sm", onclick: () => downloadFile(`${slug(w.label)}.txt`, stripMd(w.text)) }, [icon("download"), "Export"]),
+        h("button", { class: "btn btn--ghost btn--sm", style: { color: "var(--coral)", marginLeft: "auto" }, onclick: () => { Store.removeWork(w.id); toast("Deleted"); modal.close(); } }, [icon("trash"), "Delete"]),
+      ]),
+      bodyText,
+    ]);
+    const modal = openModal({ title: w.label, body });
+  }
+
+  page.append(filterRow, list);
+  return page;
+}
+
+function emoji(k) { return ({ copy: "✍️", ideas: "💡", campaign: "🎯", product: "🏷️" })[k] || "⭐"; }
+function preview(t) { return stripMd(t).replace(/\n/g, " ").slice(0, 60) + "…"; }
+function slug(s) { return s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) || "mochi"; }
+
+
+/* ===== js/views/profile.js ===== */
+/* ============================================================================
+   views/profile.js — brand voice + AI settings + data
+   ========================================================================== */
+
+const TONE_WORDS = ["warm", "witty", "bold", "premium", "playful", "minimal", "friendly", "confident", "cheeky", "calm", "expert", "hype"];
+
+function ProfileView({ navigate, params = {} }) {
+  const page = h("div", { class: "page" });
+  const brand = Store.get("brand");
+  const settings = Store.get("settings");
+
+  page.append(
+    h("div", { class: "between" }, [
+      h("div", { class: "stack-sm" }, [
+        h("h1", { class: "page-title", text: "Studio setup" }),
+        h("p", { class: "lead", text: "Teach mochi your voice and connect its brain." }),
+      ]),
+      mascot("sky", "happy", "float"),
+    ])
+  );
+
+  /* ============ Brand voice ============ */
+  const nameIn = inp(brand.name, "Acme Co.");
+  const oneLinerIn = inp(brand.oneLiner, "We make…");
+  const audienceIn = area(brand.audience, "Who are you talking to?");
+  const notesIn = area(brand.notes, "Quirks: sentence length, spelling, do’s & don’ts…");
+  const avoidIn = inp(brand.avoidWords, "words to ban, comma separated");
+
+  let tones = new Set(brand.voice || []);
+  const toneRow = h("div", { class: "chip-row" });
+  TONE_WORDS.forEach((t) => {
+    const chip = h("button", { class: "chip" + (tones.has(t) ? " is-on" : ""), onclick: () => { tones.has(t) ? tones.delete(t) : tones.add(t); chip.classList.toggle("is-on"); } }, [t]);
+    toneRow.append(chip);
+  });
+
+  const brandCard = h("div", { class: "card stack" }, [
+    h("div", { class: "between" }, [h("h2", { class: "section", text: "Brand voice" }), h("span", { class: "badge ink", text: "used on every draft" })]),
+    f("Brand name", nameIn),
+    f("One-liner", oneLinerIn),
+    f("Audience", audienceIn),
+    f("Tone words", toneRow),
+    f("Style notes", notesIn),
+    f("Never use", avoidIn),
+    h("button", { class: "btn btn--ink btn--block", onclick: saveBrand }, [icon("save"), "Save voice"]),
+  ]);
+
+  function saveBrand() {
+    Store.patch("brand", {
+      name: nameIn.value.trim() || "Your Brand",
+      oneLiner: oneLinerIn.value.trim(),
+      audience: audienceIn.value.trim(),
+      notes: notesIn.value.trim(),
+      avoidWords: avoidIn.value.trim(),
+      voice: [...tones],
+    });
+    toast("Voice saved — drafts will sound like you", "ok");
+  }
+
+  /* ============ AI connection ============ */
+  let provider = settings.provider;
+
+  const providerChips = h("div", { class: "chip-row" }, [
+    provChip("anthropic", "Claude (Anthropic)"),
+    provChip("openai", "OpenAI-compatible"),
+  ]);
+  function provChip(id, label) {
+    const chip = h("button", { class: "chip" + (provider === id ? " is-on" : ""), onclick: () => { provider = id; [...providerChips.children].forEach((c) => c.classList.toggle("is-on", c.dataset.id === id)); syncProvider(); } }, [label]);
+    chip.dataset.id = id;
+    return chip;
+  }
+
+  const keyIn = h("input", { class: "input", type: "password", value: settings.apiKey, placeholder: "Paste your API key", autocomplete: "off" });
+  const showKey = h("button", { class: "btn btn--ghost btn--sm", onclick: () => { keyIn.type = keyIn.type === "password" ? "text" : "password"; } }, ["Show"]);
+  const modelIn = h("input", { class: "input", value: settings.model, placeholder: "model name" });
+  const baseUrlField = f("API base URL", h("input", { class: "input", value: settings.baseUrl, placeholder: "https://api.openai.com/v1", id: "baseurl" }));
+  const baseUrlIn = baseUrlField.querySelector("#baseurl");
+
+  const creativity = h("input", { type: "range", min: 0, max: 1, step: 0.05, value: settings.creativity, class: "range" });
+  const creativityLabel = h("span", { class: "tiny", text: creativityText(settings.creativity) });
+  creativity.addEventListener("input", () => creativityLabel.textContent = creativityText(creativity.value));
+
+  const testBtn = h("button", { class: "btn btn--ghost flex-1", onclick: doTest }, [icon("spark"), "Test connection"]);
+  const saveAiBtn = h("button", { class: "btn btn--accent flex-1", onclick: saveAi }, [icon("save"), "Save"]);
+
+  const modelHint = h("div", { class: "hint", html: modelHintHTML(provider) });
+
+  const aiCard = h("div", { class: "card stack" }, [
+    h("div", { class: "between" }, [h("h2", { class: "section", text: "mochi’s brain" }), keyStatus()]),
+    h("p", { class: "tiny", style: { marginTop: "-6px" }, text: "Your key is stored only in this browser and sent straight to the provider. There’s no mochi server." }),
+    f("Provider", providerChips),
+    f("API key", h("div", { class: "row gap-sm" }, [keyIn, showKey])),
+    baseUrlField,
+    h("div", { class: "field", style: { marginBottom: 0 } }, [h("label", { text: "Model" }), modelIn, modelHint]),
+    h("div", { class: "field", style: { marginBottom: 0 } }, [
+      h("div", { class: "between" }, [h("label", { text: "Creativity", style: { margin: 0 } }), creativityLabel]),
+      creativity,
+    ]),
+    h("div", { class: "row gap-sm" }, [testBtn, saveAiBtn]),
+  ]);
+
+  function syncProvider() {
+    baseUrlField.style.display = provider === "openai" ? "block" : "none";
+    modelHint.innerHTML = modelHintHTML(provider);
+    if (provider === "anthropic" && !modelIn.value.startsWith("claude")) modelIn.value = "claude-sonnet-4-20250514";
+    if (provider === "openai" && modelIn.value.startsWith("claude")) modelIn.value = "gpt-4o-mini";
+  }
+  syncProvider();
+
+  function saveAi() {
+    Store.patch("settings", {
+      provider,
+      apiKey: keyIn.value.trim(),
+      model: modelIn.value.trim() || (provider === "anthropic" ? "claude-sonnet-4-20250514" : "gpt-4o-mini"),
+      baseUrl: baseUrlIn.value.trim() || "https://api.openai.com/v1",
+      creativity: +creativity.value,
+      onboarded: true,
+    });
+    toast("Saved", "ok");
+    refreshStatus();
+  }
+
+  async function doTest() {
+    saveAi();
+    testBtn.disabled = true;
+    const orig = testBtn.innerHTML; testBtn.textContent = "Testing…";
+    try {
+      const ok = await testConnection();
+      toast(ok ? "Connected! mochi is ready 🎉" : "Got a response — looks connected.", "ok");
+    } catch (err) {
+      toast(explainError(err), "err");
+    } finally {
+      testBtn.disabled = false; testBtn.innerHTML = ""; testBtn.append(icon("spark"), document.createTextNode("Test connection"));
+    }
+  }
+
+  function keyStatus() {
+    return h("span", { class: "badge", style: hasKey() ? { background: "#dff5e8", color: "#1f9d57" } : { background: "var(--pink-2)", color: "var(--accent-2)" }, text: hasKey() ? "Connected" : "Not connected" });
+  }
+  function refreshStatus() {
+    const fresh = keyStatus();
+    aiCard.querySelector(".badge").replaceWith(fresh);
+  }
+
+  /* ============ Data ============ */
+  const dataCard = h("div", { class: "card stack" }, [
+    h("h2", { class: "section", text: "Your data" }),
+    h("p", { class: "tiny", style: { marginTop: "-6px" }, text: "Brand, catalog and library live in this browser. Back them up or move them to another device." }),
+    h("div", { class: "grid-2 collapse" }, [
+      h("button", { class: "btn btn--ghost", onclick: exportData }, [icon("download"), "Export"]),
+      h("button", { class: "btn btn--ghost", onclick: importData }, [icon("upload"), "Import"]),
+    ]),
+    h("button", { class: "btn btn--ghost btn--block", style: { color: "var(--coral)" }, onclick: resetData }, [icon("trash"), "Reset everything"]),
+  ]);
+
+  function exportData() {
+    downloadFile(`mochi-backup-${new Date().toISOString().slice(0, 10)}.json`, Store.exportJSON(), "application/json");
+    toast("Backup downloaded", "ok");
+  }
+  function importData() {
+    const input = h("input", { type: "file", accept: "application/json", style: { display: "none" } });
+    input.addEventListener("change", () => {
+      const file = input.files[0]; if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => { try { Store.importJSON(reader.result); toast("Imported 🎉", "ok"); setTimeout(() => navigate("profile"), 300); } catch { toast("That file couldn’t be read", "err"); } };
+      reader.readAsText(file);
+    });
+    document.body.append(input); input.click(); input.remove();
+  }
+  function resetData() {
+    const body = h("div", {}, [
+      h("p", { style: { marginBottom: "16px" }, text: "This wipes your brand voice, catalog edits, settings and saved library. Can’t be undone." }),
+      h("div", { class: "row gap-sm" }, [
+        h("button", { class: "btn btn--ghost flex-1", onclick: () => modal.close() }, ["Keep my data"]),
+        h("button", { class: "btn flex-1", style: { background: "var(--coral)", color: "#fff" }, onclick: () => { Store.reset(); toast("Reset done"); modal.close(); setTimeout(() => navigate("home"), 300); } }, ["Reset"]),
+      ]),
+    ]);
+    const modal = openModal({ title: "Reset everything?", body });
+  }
+
+  page.append(aiCard, brandCard, dataCard, h("div", { class: "center tiny", style: { paddingTop: "10px" }, html: "made with 🤍 · mochi is a static app — your data never leaves your device" }));
+
+  if (params.focus === "ai") setTimeout(() => aiCard.scrollIntoView({ behavior: "smooth" }), 60);
+  return page;
+
+  /* helpers */
+  function f(label, control) { return h("div", { class: "field", style: { marginBottom: 0 } }, [h("label", { text: label }), control]); }
+  function inp(val, ph) { return h("input", { class: "input", value: val || "", placeholder: ph }); }
+  function area(val, ph) { return h("textarea", { class: "textarea", rows: 2, value: val || "", placeholder: ph }); }
+}
+
+function creativityText(v) {
+  v = +v;
+  if (v < 0.35) return "Precise & safe";
+  if (v < 0.7) return "Balanced";
+  if (v < 0.9) return "Creative";
+  return "Wild & surprising";
+}
+function modelHintHTML(provider) {
+  return provider === "anthropic"
+    ? `Tip: <code>claude-sonnet-4-20250514</code> (great default) or <code>claude-opus-4-20250514</code>. See README for current names.`
+    : `Works with OpenAI, OpenRouter, Together, local proxies. e.g. <code>gpt-4o-mini</code>, <code>gpt-4o</code>. Set the matching base URL above.`;
+}
+
+
+/* ===== js/app.js ===== */
+/* ============================================================================
+   app.js — controller: shell, routing, navigation, onboarding
+   ========================================================================== */
+
+
+const ROUTES = {
+  home:     { view: HomeView,     title: "Home" },
+  write:    { view: WriteView,    title: "Write" },
+  ideate:   { view: IdeateView,   title: "Ideate" },
+  campaign: { view: CampaignView, title: "Campaign" },
+  products: { view: ProductsView, title: "Products" },
+  insights: { view: InsightsView, title: "Insights" },
+  library:  { view: LibraryView,  title: "Library" },
+  profile:  { view: ProfileView,  title: "Studio" },
+};
+
+// bottom-bar / rail items (FAB sits in the middle on mobile)
+const NAV = [
+  { id: "home",     label: "Home",     icon: "home" },
+  { id: "ideate",   label: "Ideas",    icon: "bulb" },
+  { id: "FAB" },
+  { id: "insights", label: "Insights", icon: "chart" },
+  { id: "profile",  label: "Studio",   icon: "user" },
+];
+
+const app = document.getElementById("app");
+let routeParams = {};
+
+function parseHash() {
+  const raw = (location.hash || "#home").replace(/^#/, "");
+  const [name] = raw.split("?");
+  return ROUTES[name] ? name : "home";
+}
+
+function navigate(name, params = {}) {
+  routeParams = params;
+  if (parseHash() === name) render();        // same route, re-render with params
+  else location.hash = name;                 // triggers hashchange → render
+}
+
+function render() {
+  const name = parseHash();
+  const route = ROUTES[name];
+
+  const shell = h("div", { class: "shell" }, [
+    buildHeader(name),
+    h("main", { class: "content", id: "main" }),
+    buildNav(name),
+  ]);
+  clear(app).append(shell);
+
+  const content = shell.querySelector("#main");
+  try {
+    const node = route.view({ navigate, params: routeParams });
+    content.append(node);
+  } catch (err) {
+    console.error(err);
+    content.append(h("div", { class: "empty" }, [h("h3", { text: "Something glitched" }), h("p", { class: "tiny", text: String(err.message || err) })]));
+  }
+  routeParams = {};                          // consume one-shot params
+  window.scrollTo(0, 0);
+}
+
+/* ------------------------------- header --------------------------------- */
+function buildHeader(name) {
+  const title = ROUTES[name].title;
+  const back = name !== "home"
+    ? h("button", { class: "iconbtn", "aria-label": "Home", onclick: () => navigate("home") }, icon("back"))
+    : null;
+
+  const brand = h("div", { class: "brand" }, [
+    h("div", { class: "brand__word", html: `mochi<span class="brand__dot">.</span>` }),
+  ]);
+
+  return h("header", { class: "header" }, [
+    back || brand,
+    h("div", { class: "header__spacer" }),
+    name !== "home" ? h("div", { class: "header__sub hide-mobile", text: title }) : null,
+    h("button", { class: "iconbtn", "aria-label": "Search", onclick: openCommand }, icon("search")),
+    h("button", { class: "iconbtn", "aria-label": "Library", onclick: () => navigate("library") }, icon("bell")),
+  ]);
+}
+
+/* ------------------------------- nav ------------------------------------ */
+function buildNav(active) {
+  const nav = h("nav", { class: "nav" });
+
+  // desktop brand on the rail
+  nav.append(h("div", { class: "nav__brand" }, [h("div", { class: "brand__word", html: `mochi<span class="brand__dot">.</span>` })]));
+
+  NAV.forEach((item) => {
+    if (item.id === "FAB") {
+      nav.append(h("button", { class: "nav__fab", "aria-label": "Create", onclick: openCreateMenu }, [icon("plus"), h("span", { class: "fab-label", text: "Create" })]));
+      return;
+    }
+    nav.append(h("button", {
+      class: "nav__item" + (active === item.id ? " is-active" : ""),
+      onclick: () => navigate(item.id),
+      "aria-label": item.label,
+    }, [icon(item.icon), h("span", { text: item.label })]));
+  });
+
+  return nav;
+}
+
+/* --------------------------- create menu (FAB) -------------------------- */
+function openCreateMenu() {
+  const opts = [
+    { t: "Write copy", d: "Ads, emails, social, pages", ic: "write", tint: "var(--butter-2)", go: "write" },
+    { t: "Brainstorm", d: "Angles, hooks, names", ic: "bulb", tint: "var(--pink-2)", go: "ideate" },
+    { t: "Plan campaign", d: "Concept → copy → SKUs", ic: "target", tint: "var(--sky-2)", go: "campaign" },
+    { t: "Pick products", d: "What to feature & why", ic: "tag", tint: "var(--sage-2)", go: "products" },
+    { t: "See insights", d: "The numbers, visually", ic: "chart", tint: "var(--grape-2)", go: "insights" },
+  ];
+  const body = h("div", { class: "stack-sm" }, opts.map((o) =>
+    h("button", { class: "prod", style: { width: "100%", textAlign: "left", cursor: "pointer", gridTemplateColumns: "44px 1fr auto" }, onclick: () => { modal.close(); navigate(o.go); } }, [
+      h("div", { class: "prod__emoji", style: { background: o.tint } }, icon(o.ic)),
+      h("div", {}, [h("div", { class: "prod__name", text: o.t }), h("div", { class: "prod__meta", text: o.d })]),
+      icon("arrow"),
+    ])
+  ));
+  const modal = openModal({ title: "What shall we make?", body });
+}
+
+/* ------------------------- command palette ------------------------------ */
+function openCommand() {
+  const input = h("input", { class: "input", placeholder: "Ask mochi anything… e.g. “email for the candle launch”", autofocus: true });
+  input.addEventListener("keydown", (e) => { if (e.key === "Enter") submit(); });
+  const body = h("div", { class: "stack" }, [
+    input,
+    h("p", { class: "tiny", text: "I’ll take you to the right tool with your brief ready to go." }),
+    h("button", { class: "btn btn--accent btn--block", onclick: submit }, [icon("send"), "Go"]),
+  ]);
+  const modal = openModal({ title: "Quick start", body });
+  setTimeout(() => input.focus(), 50);
+
+  function submit() {
+    const q = input.value.trim();
+    modal.close();
+    if (!q) return;
+    if (!hasKey()) { toast("Add your API key in Studio first", "err"); navigate("profile"); return; }
+    const dest = route(q);
+    navigate(dest.view, { prefill: q, autorun: dest.autorun });
+  }
+  function route(q) {
+    const s = q.toLowerCase();
+    const has = (...w) => w.some((x) => s.includes(x));
+    if (has("campaign", "launch", "promo", "plan", "calendar")) return { view: "campaign", autorun: false };
+    if (has("idea", "brainstorm", "angle", "hook", "name", "tagline", "narrative", "concept")) return { view: "ideate", autorun: true };
+    if (has("which product", "feature", "sku", "bestseller", "what to sell")) return { view: "products", autorun: true };
+    if (has("insight", "data", "trend", "analytics", "report", "dashboard")) return { view: "insights", autorun: false };
+    return { view: "write", autorun: false };
+  }
+}
+
+/* --------------------------- onboarding --------------------------------- */
+function maybeOnboard() {
+  const s = Store.get("settings");
+  if (s.onboarded || hasKey()) return;
+  const body = h("div", { class: "stack" }, [
+    h("div", { class: "center" }, [
+      h("div", { style: { fontSize: "44px", marginBottom: "6px" }, text: "🍡" }),
+      h("p", { class: "lead", text: "I’m mochi — your creative co-pilot. I draft, brainstorm and read your data, while you stay the artist." }),
+    ]),
+    h("div", { class: "card card--tint tint-butter", style: { border: "none" } }, [
+      h("div", { style: { fontWeight: 700, marginBottom: "6px" }, text: "Two tiny steps to start:" }),
+      h("div", { class: "tiny", html: "1 · Connect a brain (your Anthropic or OpenAI key)<br>2 · Tell me your brand voice" }),
+    ]),
+    h("button", { class: "btn btn--accent btn--block", onclick: () => { modal.close(); navigate("profile", { focus: "ai" }); } }, [icon("key"), "Connect & set up"]),
+    h("button", { class: "btn btn--ghost btn--block", onclick: () => { Store.patch("settings", { onboarded: true }); modal.close(); } }, ["I’ll explore first"]),
+  ]);
+  const modal = openModal({ title: "Hello~ 👋", body });
+}
+
+/* ------------------------------- boot ----------------------------------- */
+window.addEventListener("hashchange", render);
+
+function boot() {
+  // hide splash
+  const bootEl = document.getElementById("boot");
+  if (bootEl) { bootEl.classList.add("hide"); setTimeout(() => bootEl.remove(), 450); }
+  render();
+  setTimeout(maybeOnboard, 600);
+
+  
+}
+
+if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+else boot();
+
+</script>
+</body>
+</html>
